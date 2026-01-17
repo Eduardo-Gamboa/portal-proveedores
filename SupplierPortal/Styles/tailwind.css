@@ -1,0 +1,27 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+    height: 100%!important;
+}
+
+
+.rz-datagrid {
+    scrollbar-width: thin; /* Para navegadores como Firefox */
+    scrollbar-color: #007BFF #F1F1F1; /* Color de la barra y el fondo */
+}
+
+    .rz-datagrid::-webkit-scrollbar {
+        width: 10px; /* Ancho de la barra de desplazamiento */
+        height: 10px; /* Altura para scroll horizontal */
+    }
+
+    .rz-datagrid::-webkit-scrollbar-thumb {
+        background-color: #007BFF; /* Color de la barra */
+        border-radius: 5px; /* Bordes redondeados */
+    }
+
+    .rz-datagrid::-webkit-scrollbar-track {
+        background-color: #F1F1F1; /* Color del fondo */
+    }

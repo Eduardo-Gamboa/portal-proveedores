@@ -1,0 +1,51 @@
+﻿@namespace SupplierPortal.Components.Layout.Components
+@using SupplierPortal.Abstractions.Models
+@inject ISidebarServices proveedores
+
+<RadzenStack Orientation="Orientation.Vertical" AlignItems="AlignItems.Start" JustifyContent="JustifyContent.Center" Gap="0.5rem" class="flex p-2">
+    <RadzenLabel Text="Elegir proveedor" class="text-white" />
+    <RadzenDropDown @bind-Value="valueProveedor"
+                    AllowFiltering=true
+                    Data="@companyNames"
+                    TextProperty="NombreCodigo"
+                    ValueProperty="Id"
+                    Style="width: 100%; max-width: 400px;"
+                    Change="HandleProveedorChange" />
+</RadzenStack>
+
+@code {
+    RadzenDropDown<int> radzenDropDown;
+    private int valueProveedor;
+    private List<Proveedores> companyNames = new();
+
+    [CascadingParameter]
+    public SelectedProvider ProveedorSeleccionado { get; set; }
+
+    protected override async Task OnInitializedAsync()
+    {
+        companyNames = await proveedores.ObtenerProveedores();
+        valueProveedor = companyNames.FirstOrDefault()?.Id ?? 0;
+        if (companyNames.Any())
+        {
+            ProveedorSeleccionado.Id = valueProveedor;
+            ProveedorSeleccionado.Nombre = companyNames.FirstOrDefault()?.Nombre;
+            ProveedorSeleccionado.NombreCodigo = companyNames.FirstOrDefault()?.NombreCodigo;
+            ProveedorSeleccionado.Usuario = companyNames.FirstOrDefault()?.Usuario;
+        }
+    }
+
+    private async Task HandleProveedorChange(object value)
+    {
+        valueProveedor = (int)value;
+        ProveedorSeleccionado.Id = valueProveedor;
+        ProveedorSeleccionado.Nombre = companyNames.FirstOrDefault(p => p.Id == valueProveedor)?.Nombre;
+        ProveedorSeleccionado.NombreCodigo = companyNames.FirstOrDefault(p => p.Id == valueProveedor)?.NombreCodigo;
+        ProveedorSeleccionado.Usuario = companyNames.FirstOrDefault(p => p.Id == valueProveedor)?.Usuario;
+        ProveedorSeleccionado.ChangeProvider(ProveedorSeleccionado);
+        await OnProveedorChanged.InvokeAsync(ProveedorSeleccionado);
+       
+    }
+
+    [Parameter]
+    public EventCallback<SelectedProvider> OnProveedorChanged { get; set; }
+}

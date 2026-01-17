@@ -1,0 +1,11 @@
+﻿global using Microsoft.Extensions.DependencyInjection;
+global using Newtonsoft.Json;
+global using SupplierPortal.Abstractions.Helpers;
+global using SupplierPortal.Abstractions.Interfaces;
+global using SupplierPortal.Abstractions.Models;
+global using SupplierPortal.HttpSap.Interfaces;
+global using SupplierPortal.HttpSap.Models;
+global using SupplierPortal.HttpSap.Services;
+global using System.Net;
+global using System.Net.Http.Headers;
+global using System.Text;

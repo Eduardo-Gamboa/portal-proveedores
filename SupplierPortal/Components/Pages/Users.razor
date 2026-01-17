@@ -1,0 +1,89 @@
+﻿@page "/users"
+@using SupplierPortal.Abstractions.Models
+@using SupplierPortal.Components.Pages.Components
+@inject IAccountService AccountService
+@inject ILogger<Users> logger
+@attribute [Authorize]
+
+<PageTitle>@PageTitle</PageTitle>
+
+<div class="flex flex-col gap-4">
+    @if (ErrorMessage != string.Empty)
+    {
+        <RadzenAlert AlertStyle="AlertStyle.Danger" AllowClose="true" Close="() => ErrorMessage = string.Empty" ShowIcon="false" Variant="Variant.Flat" Shade="Shade.Lighter">
+            @ErrorMessage
+        </RadzenAlert>
+    }
+    <UsersFilterForm usersFilterModel="filterModel" OnSearch="PerformSearch" OnClear="ClearSearch" />
+    <div class="mt-4">
+        <div class="flex justify-between">
+            <span class="text-3xl font-bold text-gray-600">Listado de usuarios</span>
+            <a href="users/import" class="bg-turistore-dark-blue py-2 px-4 hover:text-white text-white rounded-md hover:drop-shadow-md mb-2">
+                <i class="fa-solid fa-plus mr-2"></i>
+                Importar usuario SAP
+            </a>
+        </div>
+        <hr />
+    </div>
+    <RadzenDataGrid style="min-height: 335px;" @ref="UsersGrid" AllowColumnResize="true" IsLoading=@isLoading Data="@UsersData" AllowFiltering="true" AllowPaging="true" AllowSorting="true" PageSize="10"
+                    EmptyText="No hay registros para mostrar">
+        <Columns>
+            <RadzenDataGridColumn Property="@nameof(User.Estado)" Title="Acciones">
+                <Template Context="data">
+                        @if (data.Estado)
+                        {
+                        <div class="cursor-pointer" @onclick="() => DisableUser(data.Id)">
+                                <i class="fa-solid fa-x text-red-500 mr-2"></i>
+                                <span>Desactivar</span>
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="cursor-pointer" @onclick="() => EnableUser(data.Id, data.Usuario)">
+                                <i class="fa-solid fa-check text-green-500 mr-2"></i>
+                                <span>Activar</span>
+                            </div>
+                        }
+                </Template>
+            </RadzenDataGridColumn>
+            <RadzenDataGridColumn Property="@nameof(User.Estado)" Title="Estado">
+                <Template Context="data">
+                    @if (data.Estado)
+                    {
+                        <div class="rounded-full h-[20px] w-[20px] bg-green-500"></div>
+                    }
+                    else
+                    {
+                        <div class="rounded-full h-[20px] w-[20px] bg-red-500"></div>
+                    }
+                </Template>
+            </RadzenDataGridColumn>
+            <RadzenDataGridColumn Property="@nameof(User.Bloqueado)" Title="Bloqueo" Width="80px">
+                <Template Context="data">
+                    @if (data.Bloqueado)
+                    {
+                        <div class="cursor-pointer hover:bg-gray-100 rounded p-1" @onclick="() => UnblockUser(data.Id)" title="Usuario bloqueado - Clic para desbloquear">
+                            <i class="fa-solid fa-lock text-red-600 text-lg"></i>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="p-1" title="Usuario desbloqueado">
+                            <i class="fa-solid fa-lock-open text-green-600 text-lg"></i>
+                        </div>
+                    }
+                </Template>
+            </RadzenDataGridColumn>
+            <RadzenDataGridColumn Property="@nameof(User.Usuario)" Title="Usuario" />
+            <RadzenDataGridColumn Property="@nameof(User.Nombre)" Title="Nombre" />
+            <RadzenDataGridColumn Property="@nameof(User.Rfc)" Title="Rfc" />
+            <RadzenDataGridColumn Property="@nameof(User.Rol)" Title="Rol" />
+            <RadzenDataGridColumn Property="@nameof(User.Correo)" Title="Correo" />
+            <RadzenDataGridColumn Property="@nameof(User.FechaAltaSap)" Title="Alta SAP" FormatString="{0:dd/MM/yyyy hh:m tt}" />
+            <RadzenDataGridColumn Property="@nameof(User.FechaActivacion)" Title="Activación" FormatString="{0:dd/MM/yyyy hh:m tt}" />
+            <RadzenDataGridColumn Property="@nameof(User.FechaDesactivacion)" Title="Desactivación" FormatString="{0:dd/MM/yyyy hh:m tt}" />
+        </Columns>
+    </RadzenDataGrid>
+</div>
+
+

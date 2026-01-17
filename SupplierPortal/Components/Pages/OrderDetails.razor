@@ -1,0 +1,150 @@
+﻿@page "/orderDetails/{NoOrder}/{Branch}"
+@attribute [Authorize]
+@inject ISapService SapServices
+@inject IFileServices FileServices
+@inject IJSRuntime JS
+@inject Radzen.DialogService DialogService
+@inject NavigationManager Navigation
+@inject IAccountService AccountService
+
+<PageTitle>@pageTitle</PageTitle>
+<div class="flex flex-col gap-4">
+     @if (errorMessage != string.Empty)
+    {
+        <RadzenAlert AlertStyle="AlertStyle.Danger" ShowIcon="false" Variant="Variant.Filled" AllowClose="true" Close="() => errorMessage = string.Empty" Shade="Shade.Lighter">
+            @errorMessage
+        </RadzenAlert>
+    }    
+    <div class="grid-cols-7 grid gap-2">
+        <div>
+            <RadzenText Text="Código Proveedor:" TextStyle="TextStyle.Subtitle2" TagName="TagName.H3" />
+            <RadzenText Text="@proveedorId" TextStyle="TextStyle.Subtitle2" TagName="TagName.H3" />
+        </div>
+        <div>
+            <RadzenText Text="Número de documento:" TextStyle="TextStyle.Subtitle2" TagName="TagName.H3" />
+            <RadzenText Text="@orderData.NoOrden" TextStyle="TextStyle.Subtitle2" TagName="TagName.H3" />
+        </div>
+        <div>
+            <RadzenText Text="RFC:" TextStyle="TextStyle.Subtitle2" TagName="TagName.H3"/>
+            <RadzenText Text="@rfc" TextStyle="TextStyle.Subtitle2" TagName="TagName.H3" />
+        </div>
+        <div>
+            <RadzenText Text="Razón Social:" TextStyle="TextStyle.Subtitle2" TagName="TagName.H3" />
+            <RadzenText Text="@razonSocial" TextStyle="TextStyle.Subtitle2" TagName="TagName.H3" />
+        </div>
+        <div>
+            <RadzenText Text="Estado:" TextStyle="TextStyle.Subtitle2" TagName="TagName.H3" />
+            <RadzenText Text="@orderData.Estado" TextStyle="TextStyle.Subtitle2" TagName="TagName.H3" />
+        </div>
+        <div>
+            <RadzenText Text="Fecha:" TextStyle="TextStyle.Subtitle2" TagName="TagName.H3" />
+            <RadzenText Text="@orderData.FechaCreacion.ToString("dd/MM/yy")"  />
+        </div>    
+    </div>
+    <div class="mt-4">
+        <div class="flex justify-between">
+            <span class="text-3xl font-bold text-gray-600">Líneas de la orden de compra</span>
+        </div>
+        <hr />
+    </div>
+    @if (isSupplinerNameVisible)
+    {
+        <div class="mt-4">
+            <span class="text-2xl font-bold text-gray-600">Proveedor:</span>
+            <span class="text-turistore-orange text-2xl font-bold">@providerName</span>
+            <hr />
+        </div>
+    }
+
+    @* Botón "Rechazar todo" ocultado
+    <div class="mt-4">
+        <div class="flex justify-between">
+            @if (isRejectVisible)
+            {
+                <button class="mb-2 rounded-md bg-red-500 px-4 py-2 text-white hover:text-white hover:drop-shadow-md" @onclick="AllRejectData" >
+                    <i class="fa-solid fa-xmark mr-2"></i>
+                    Rechazar todo
+                </button>
+            }
+        </div>
+        <hr />
+    </div>
+    *@
+
+    <RadzenDataGrid @ref="grdDetailsOrder" ShowPagingSummary="true"
+                    AllowColumnResize="true" AllowSorting="true" PageSize="10" AllowPaging="true" 
+                    Data="@detailsOrder" TItem="SupplierPortal.Abstractions.Models.SAPOrderDetail"                   
+                    IsLoading=@isLoading Sort="@ShowLoading" Page="@ShowLoading" Group="@ShowLoading" AllowRowSelectOnRowClick="false"
+                    Filter="@ShowLoading">
+        <Columns>
+            @* Columnas de rechazo ocultadas
+            <RadzenDataGridColumn Width="25px" Sortable="false" Filterable="false" Title="Rechazar linea" Visible="@isRejectVisible">
+                <HeaderTemplate>
+                    <RadzenCheckBox TValue="bool?"
+                                    Value="@((SelectedData == null || SelectedData?.Any() != true) ? false : !detailsOrder.Where(data => data.Estado != "Rechazado").All(data => SelectedData.Contains(data)) ? null : detailsOrder.Where(data => data.Estado != "Rechazado").Any(data => SelectedData.Contains(data)))"
+                                    Change=@(args => CheckBoxChangeAll(args))
+                                     />
+                </HeaderTemplate>
+                <Template Context="data">
+                    <RadzenStack Orientation="Orientation.Horizontal" JustifyContent="JustifyContent.Center" AlignItems="AlignItems.Center" Gap="0.5rem;" Wrap="FlexWrap.Wrap">
+                        <RadzenCheckBox Value="@(SelectedData != null && SelectedData.Contains(data))"
+                                        Disabled="@(data.Estado == "Rechazado")"
+                                        TValue="bool" Change=@(args => CheckBoxChange(args,data)) />
+                    </RadzenStack>
+                </Template>
+            </RadzenDataGridColumn>
+            <RadzenDataGridColumn  Sortable="false" Filterable="false" Title="Rechazar linea" Visible="@isRejectVisible" Width="55px">
+                <Template Context="data">
+                    @if (data.Estado != "Rechazado")
+                    {
+                        <div class="cursor-pointer" @onclick="() => RejectData(data)">
+                            <i class="fa-solid fa-x mr-2 text-red-500"></i>
+                            <span>Rechazar</span>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="cursor-pointer">
+                            <i class="fa-solid fa-check mr-2 text-red-500"></i>
+                            <span>Rechazado</span>
+                        </div>
+                    }
+                </Template>
+            </RadzenDataGridColumn>
+            *@
+            <RadzenDataGridColumn  Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrderDetail.Estado)" Title="Estado" Width="50px">
+                <Template Context="data">
+                    @if (data.Estado != "Rechazado")
+                    {
+                        <div class="h-[20px] w-[20px] rounded-full bg-green-500"></div>
+                    }
+                    else
+                    {
+                        <div class="h-[20px] w-[20px] rounded-full bg-red-500"></div>
+                    }
+                </Template>
+            </RadzenDataGridColumn>
+            <RadzenDataGridColumn Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrderDetail.NoPartida)" Title="Posición" Width="50px" />
+            <RadzenDataGridColumn Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrderDetail.SKU)" Title="SKU" Width="60px" />
+            <RadzenDataGridColumn Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrderDetail.Descripcion)" Title="Descripción" Width="280px" />
+            <RadzenDataGridColumn Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrderDetail.Cantidad)" Title="Cantidad OC" FormatString="{0:F3}" Width="50px" />
+            <RadzenDataGridColumn Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrderDetail.CantidadRecepcionada)" Title="Cantidad Recepcionada" FormatString="{0:F3}" Width="60px" Visible="isVisibleRecepcion" />
+            <RadzenDataGridColumn Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrderDetail.PrecioUnitario)" Title="Precio Unitario" FormatString="{0:C}" Width="50px" />
+            <RadzenDataGridColumn Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrderDetail.Unidad)" Title="Unidad" Width="50px" />
+        </Columns>
+        <FooterTemplate>
+            <RadzenStack Orientation="Orientation.Horizontal" JustifyContent="JustifyContent.Right" AlignItems="AlignItems.End" Gap="1rem;" Wrap="FlexWrap.Wrap">
+                <RadzenLabel Text="Exportar tabla" />
+                <RadzenButton Icon="grid_on" Text="xls" Click="@(args => Export("excel"))" class="custom-button-dark-blue" />
+                <RadzenButton Icon="picture_as_pdf" Text="pdf" Click="@(args => Export("csv"))" class="custom-button-dark-blue" />
+            </RadzenStack>
+        </FooterTemplate>
+        <LoadingTemplate>
+            <RadzenProgressBarCircular ProgressBarStyle="ProgressBarStyle.Primary" Value="100" ShowValue="false" Mode="ProgressBarMode.Indeterminate" />
+        </LoadingTemplate>
+    </RadzenDataGrid>
+
+    <RadzenStack Orientation="Orientation.Horizontal" JustifyContent="JustifyContent.End" Gap="0.5rem">
+    <RadzenButton Click="@((args) => Close())" Text="Regresar" Icon="arrow_back" />
+    </RadzenStack>
+</div>

@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Blazored.LocalStorage" Version="4.5.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.Cookies" Version="2.1.34" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.Authorization" Version="8.0.2" />
+    <PackageReference Include="Microsoft.AspNetCore.Http.Features" Version="5.0.17" />
+    <PackageReference Include="Microsoft.Extensions.Caching.Abstractions" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.0.2" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SupplierPortal.Abstractions\SupplierPortal.Abstractions.csproj" />
+    <ProjectReference Include="..\SupplierPortal.BlobStorages\SupplierPortal.BlobStorages.csproj" />
+    <ProjectReference Include="..\SupplierPortal.Email\SupplierPortal.Email.csproj" />
+    <ProjectReference Include="..\SupplierPortal.HttpPac\SupplierPortal.HttpPac.csproj" />
+    <ProjectReference Include="..\SupplierPortal.HttpSap\SupplierPortal.HttpSap.csproj" />
+    <ProjectReference Include="..\SupplierPortal.ProviderData\SupplierPortal.ProviderData.csproj" />
+  </ItemGroup>
+
+</Project>

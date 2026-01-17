@@ -1,0 +1,102 @@
+﻿@page "/users/import"
+@using SupplierPortal.Components.Pages.Components
+@inject IAccountService AccountService
+@inject ISapService SapServices
+@inject NavigationManager Navigation
+@attribute [Authorize]
+
+<PageTitle>@pageTitle</PageTitle>
+<UserImportFilterForm userImportFilterModel="filterModel" OnSearch="PerformSearch" OnClear="ClearSearch" />
+@if (successMessage != string.Empty)
+{
+    <RadzenAlert AlertStyle="AlertStyle.Success" ShowIcon="false" Variant="Variant.Filled" AllowClose="false" Shade="Shade.Lighter">
+        @successMessage
+    </RadzenAlert>
+}
+@if (errorMessage != string.Empty)
+{
+    <RadzenAlert AlertStyle="AlertStyle.Danger" AllowClose="true" Close="() => errorMessage = string.Empty" ShowIcon="false" Variant="Variant.Filled" Shade="Shade.Lighter">
+        @errorMessage
+    </RadzenAlert>
+}
+<div class="flex flex-col gap-4">
+   
+    <div class="mt-4">
+        <div class="flex justify-between">
+            <span class="text-3xl font-bold text-gray-600">Usuarios SAP</span>
+        </div>
+        <hr />
+    </div>
+</div>
+
+<RadzenDataGrid @ref="grdSAPUsers"
+                AllowFiltering="false" Density="Density.Compact"
+                AllowColumnResize="true" AllowAlternatingRows="false"
+                FilterMode="FilterMode.Advanced" AllowGrouping="false"
+                AllowSorting="true" PageSize="10" SelectionMode="DataGridSelectionMode.Multiple"
+                AllowPaging="true" PagerHorizontalAlign="HorizontalAlign.Left"
+                Data="@dataSAPUsers" TItem="SupplierPortal.Abstractions.Models.SAPBusinessPartner"
+                ColumnWidth="300px" LogicalFilterOperator="LogicalFilterOperator.Or"
+                ShowPagingSummary="true" IsLoading=@isLoading Sort="@ShowLoading" Page="@ShowLoading" Class="custom-grid"
+                Group="@ShowLoading" Filter="@ShowLoading"
+                AllowRowSelectOnRowClick="false"
+                ExpandMode="DataGridExpandMode.Single">
+    <Columns>        
+        <RadzenDataGridColumn HeaderCssClass="custom-header" Filterable="false" Sortable="false" Width="50px" Property="Detalle" Frozen="true" Visible="@isVisible">
+            <HeaderTemplate>
+                <div class="text-white font-medium text-center">
+                    Acciones
+                </div>
+            </HeaderTemplate>
+            <Template Context="data">
+                <button class="bg-turistore-dark-blue py-2 px-4 text-white rounded-md hover:drop-shadow-md" @onclick="() => ImportUserSAP(data)">
+                    <i class="fa-solid fa-floppy-disk mr-2"></i>                    
+                    Guardar
+                </button>              
+            </Template>
+        </RadzenDataGridColumn>
+        <RadzenDataGridColumn HeaderCssClass="custom-header" Property="@nameof(SAPBusinessPartner.Id)" Filterable="false" Frozen="true" Width="100px">
+            <HeaderTemplate>
+                <div class="text-white font-medium text-center">
+                    Usuario
+                </div>
+            </HeaderTemplate>
+        </RadzenDataGridColumn>
+        <RadzenDataGridColumn HeaderCssClass="custom-header" Property="@nameof(SAPBusinessPartner.Email)" Width="120px">
+            <HeaderTemplate>
+                <div class="text-white font-medium text-center">
+                    Email
+                </div>
+            </HeaderTemplate>
+        </RadzenDataGridColumn>
+        <RadzenDataGridColumn HeaderCssClass="custom-header" Property="@nameof(SAPBusinessPartner.BusinessName)"  Frozen="false" Width="120px">
+            <HeaderTemplate>
+                <div class="text-white font-medium text-center">
+                    Razón Social
+                </div>
+            </HeaderTemplate>
+        </RadzenDataGridColumn>
+        <RadzenDataGridColumn HeaderCssClass="custom-header" Property="@nameof(SAPBusinessPartner.BusinessName)" Frozen="false" Width="120px" Visible="@isVisible">
+            <HeaderTemplate>
+                <div class="text-white font-medium text-center">
+                    Asignar rol
+                </div>
+            </HeaderTemplate>
+            <Template Context="data">
+                <RadzenRadioButtonList @bind-Value=@data.RolId TValue="int" Change="@(args => OnOptionChanged(data, args))">
+                    <Items>
+                        <RadzenRadioButtonListItem Text="Administrador" Value="1" Visible="@isVisibleRolA" />
+                        <RadzenRadioButtonListItem Text="Comprador" Value="2" Visible="@isVisibleRolA" />
+                        <RadzenRadioButtonListItem Text="Proveedor" Value="3" Visible="@isVisibleRolB" />
+                    </Items>
+                </RadzenRadioButtonList>                                                     
+            </Template>
+        </RadzenDataGridColumn>
+    </Columns>  
+    <LoadingTemplate>
+        <RadzenProgressBarCircular ProgressBarStyle="ProgressBarStyle.Primary" Value="100" ShowValue="false" Mode="ProgressBarMode.Indeterminate" />
+    </LoadingTemplate>
+</RadzenDataGrid>
+<RadzenStack Orientation="Orientation.Horizontal" JustifyContent="JustifyContent.End" Gap="0.5rem">
+    <RadzenButton Click="@((args) => Close())" Text="Regresar" Icon="arrow_back" />
+</RadzenStack>

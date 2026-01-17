@@ -1,0 +1,40 @@
+﻿@inherits LayoutComponentBase
+
+<nav class="bg-gray-100 rounded-md w-full p-4">
+    <ol class="list-reset flex">
+        @if (Breadcrumbs == null || Breadcrumbs.Count == 0)
+        {
+            <span class="text-3xl text-turistore-dark-blue font-bold">Bienvenido</span>
+        }
+        else
+        {
+            <li>
+                <NavLink class="text-xl font-bold fa-solid fa-house cursor-pointer text-turistore-dark-blue hover:text-turistore-orange"></NavLink>
+                &nbsp;
+                <NavLink href="\" class="text-xl text-turistore-dark-blue hover:text-turistore-orange">Inicio</NavLink>
+                &nbsp;
+            </li>
+
+            @foreach (var crumb in Breadcrumbs)
+            {
+                <li>
+                    <span class="text-xl text-turistore-dark-blue">/</span>&nbsp;
+                    @if (crumb.IsActive)
+                    {
+                        <span class="text-xl text-gray-600">@crumb.Title</span>
+                    }
+                    else
+                    {
+                        <NavLink href="@crumb.Url" class="text-xl text-turistore-dark-blue">@crumb.Title</NavLink>
+                    }
+                </li>
+            }
+        }
+    </ol>
+</nav>
+
+@code {
+    [Parameter]
+    public List<BreadcrumbItem> Breadcrumbs { get; set; } = new List<BreadcrumbItem>();   
+}
+

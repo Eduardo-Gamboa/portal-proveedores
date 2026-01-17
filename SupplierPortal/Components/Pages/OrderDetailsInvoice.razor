@@ -1,0 +1,174 @@
+﻿@page "/ordersDetailsInvoices"
+@using SupplierPortal.Core.Services
+@attribute [Authorize]
+@inject NotificationService NotificationService
+@inject NavigationManager Navigation
+@inject AppStateService AppStateService
+@inject ILocalStorageService LocalStorageService
+@inject IDataSettingsServices DataServices
+@inject SupplierPortal.HttpPac.Interfaces.IPacServices PacServicies
+@inject ISapService SapServices
+@inject IOrderServices OrderServices
+@inject DialogService DialogService
+
+<PageTitle>@pageTitle</PageTitle>
+<div class="flex flex-col gap-4">
+   
+    <div class="mt-4">
+        <div class="flex justify-between">
+            <span class="text-2xl font-bold text-gray-600">UUID: @comprobante.Complemento.TimbreFiscalDigital.UUID</span>
+            <span class="text-2xl font-bold text-gray-600">Total XML: @($"{String.Format(cultureInfo, formatNumeric, comprobante.Total)}")</span>
+        </div>
+        <div class="flex justify-between">
+           
+        </div>
+        <hr />
+    </div>
+    <div class="grid-cols-7 grid gap-2">
+        <div>
+            <RadzenText Text="Serie:" TextStyle="TextStyle.Subtitle2"  />
+            <RadzenText Text="@comprobante.Serie" Style="width: 100%" aria-label="Usuario" />
+        </div>
+        <div>
+            <RadzenText Text="Folio:" TextStyle="TextStyle.Subtitle2"  />
+            <RadzenText Text="@comprobante.Folio" Style="width: 100%" aria-label="Usuario" />
+        </div>
+        <div>
+            <RadzenText Text="Moneda:" TextStyle="TextStyle.Subtitle2"  />
+            <RadzenText Text="@comprobante.Moneda" Style="width: 100%" aria-label="Usuario" />
+        </div>
+        <div>
+            <RadzenText Text="Fecha y Hora:" TextStyle="TextStyle.Subtitle2"  />
+            <RadzenText Text="@comprobante.Fecha.ToString("yyyy/MM/dd HH:mm:ss")" Style="width: 100%" aria-label="Usuario" />
+        </div>
+        <div>
+            <RadzenText Text="RFC Emisor:" TextStyle="TextStyle.Subtitle2"  />
+            <RadzenText Text="@comprobante.Emisor.Rfc" Style="width: 100%" aria-label="Usuario" />
+        </div>
+        <div>
+            <RadzenText Text="RFC Receptor:" TextStyle="TextStyle.Subtitle2"  />
+            <RadzenText Text="@comprobante.Receptor.Rfc" Style="width: 100%" aria-label="Usuario" />
+        </div>      
+    </div>
+    @if (successMessage != string.Empty)
+    {
+        <RadzenAlert AlertStyle="AlertStyle.Success" ShowIcon="false" Variant="Variant.Filled" AllowClose="true" Close="() => errorMessage = string.Empty" Shade="Shade.Lighter">
+            @successMessage
+        </RadzenAlert>
+    }
+    @if (errorMessage != string.Empty)
+    {
+        <RadzenAlert AlertStyle="AlertStyle.Danger" ShowIcon="false" Variant="Variant.Filled" AllowClose="true" Close="() => errorMessage = string.Empty" Shade="Shade.Lighter">
+            @errorMessage
+        </RadzenAlert>
+    }
+    @if (isSave)
+    {
+        <RadzenAlert AlertStyle="AlertStyle.Info" AllowClose="false" ShowIcon="false" Variant="Variant.Filled" Shade="Shade.Lighter">
+            <i class="fa-solid fa-circle-notch animate-spin mr-4"></i> Guardando
+        </RadzenAlert>
+    }
+    <div class="mt-4">
+        <div class="flex justify-between">
+            <span class="text-3xl font-bold text-gray-600">@pageTitle</span>
+        </div>
+        <hr />
+    </div>
+    <RadzenDataGrid @ref="productData" Data="@products" TItem="Producto" Density="Density.Compact" Style="max-height: 450px" GridLines="DataGridGridLines.Horizontal">
+        <Columns>
+            <RadzenDataGridColumn Title="Listado de códigos artículos recepcionados" TextAlign="TextAlign.Center">
+                <Columns>
+                    <RadzenDataGridColumn TItem="Producto" Property="@nameof(Producto.RecepcionSKU)" Title="Código Artículo" Width="50px" />
+                    <RadzenDataGridColumn TItem="Producto" Property="@nameof(Producto.RecepcionDescripcion)" Title="Descripción">
+                        <Template Context="data">
+                            <div style="white-space: normal; word-wrap: break-word;">
+                                @data.RecepcionDescripcion
+                            </div>
+                        </Template>
+                    </RadzenDataGridColumn>
+                    <RadzenDataGridColumn TItem="Producto" Property="@nameof(Producto.RecepcionCantidad)" Title="Cantidad" FormatString="{0:F3}"/>
+                    <RadzenDataGridColumn TItem="Producto" Property="@nameof(Producto.RecepcionPrecio)" Title="Precio Unitario" FormatString="{0:C}">                       
+                    </RadzenDataGridColumn>
+                    <RadzenDataGridColumn TItem="Producto" Property="@nameof(Producto.RecepcionTotal)" Title="Total" FormatString="{0:C}">
+                        <FooterTemplate>
+                            Total: <b>@String.Format(cultureInfo, formatNumeric, products.Sum(o => o.RecepcionCantidad * o.RecepcionPrecio))</b>
+                        </FooterTemplate>
+                    </RadzenDataGridColumn>
+                </Columns>
+            </RadzenDataGridColumn>
+            <RadzenDataGridColumn Title="Listado de No. Identificación en XML" TextAlign="TextAlign.Center" >
+                <Columns>
+                    <RadzenDataGridColumn TItem="Producto" Property="@nameof(Producto.XMLSKU)" Title="No. Identificación">
+                    <Template Context="producto" >
+                            <RadzenDropDownDataGrid @bind-Value="producto.XMLSKU"
+                                                    Data="@GetAvailableXMLSKUOptions(producto)"
+                                                    Placeholder="Seleccione un producto"
+                                                    TextProperty="@nameof(ItemProduct.NoIdentificacion)" ValueProperty="@nameof(ItemProduct.NoIdentificacion)"
+                                                    FilterCaseSensitivity="FilterCaseSensitivity.CaseInsensitive"
+                                                    AllowClear="true" AllowFiltering="true" AllowFilteringByAllStringColumns="true"
+                                                    SearchTextPlaceholder="Buscar..."
+                                                    ShowSearch="true"
+                                                    Style="width:100%;" AllowVirtualization="true"
+                                                    Name="DropDownDataGridColumns"
+                                                    Change="@(args => OnXMLSKUChanged(args, producto))" >
+                                <Columns>
+                                    <RadzenDropDownDataGridColumn Property="@nameof(ItemProduct.NoIdentificacion)" Title="No. Identificación" />
+                                    <RadzenDropDownDataGridColumn Property="@nameof(ItemProduct.Descripcion)" Title="Descripción">
+                                        <Template Context="data">
+                                            <div style="white-space: normal; word-wrap: break-word;">
+                                                @data.Descripcion
+                                            </div>
+                                        </Template>
+
+                                    </RadzenDropDownDataGridColumn>                                                                        
+                                </Columns>
+                            </RadzenDropDownDataGrid>
+                    </Template>
+                </RadzenDataGridColumn>
+                    <RadzenDataGridColumn TItem="Producto" Property="@nameof(Producto.XMLDescripcion)" Title="Descripción">
+                        <Template Context="data">
+                            <div style="white-space: normal; word-wrap: break-word;">
+                                @data.XMLDescripcion
+                            </div>
+                        </Template>
+                    </RadzenDataGridColumn>
+                    <RadzenDataGridColumn TItem="Producto" Property="@nameof(Producto.XMLCantidad)" Title="Cantidad">
+                    <Template Context="producto">
+                            <RadzenNumeric Value="producto.XMLCantidad"
+                                       TValue="double"  Min="0" Format="F3"                                       
+                                       Style="width:100%;"
+                                       ValueChanged="@(args => OnValueChanged(args, producto))"
+                                       Disabled="string.IsNullOrEmpty (producto.XMLSKU)"
+                                        />
+                    </Template>
+                    </RadzenDataGridColumn>
+                    <RadzenDataGridColumn TItem="Producto" Property="@nameof(Producto.XMLPrecio)" Title="Precio Unitario" FormatString="{0:C}">                        
+                    </RadzenDataGridColumn>
+                    <RadzenDataGridColumn TItem="Producto" Property="@nameof(Producto.XMLTotal)" Title="Precio Total" FormatString="{0:C}">
+                        <FooterTemplate>
+                            Total: <b>@String.Format(cultureInfo, formatNumeric, products.Sum(o => o.XMLCantidad * o.XMLPrecio))</b>
+                        </FooterTemplate>
+                    </RadzenDataGridColumn>
+            </Columns>
+            </RadzenDataGridColumn>
+        </Columns>
+    </RadzenDataGrid>
+
+    <RadzenRow>
+        <RadzenColumn Size="6">
+            <RadzenStack Orientation="Orientation.Horizontal" JustifyContent="JustifyContent.Start" Gap="0.5rem">
+                <RadzenButton Click="@HandleSaveClick"
+                              Text="@(isSave ? "Guardando..." : "Guardar")"
+                              Icon="@(isSave ? "hourglass_empty" : "save")"
+                              class="custom-button-green"
+                              Disabled="@(disabledSave || isSave)" />
+                <RadzenButton Click="@((args) => AutomaticUpdateItems())" Text="Selección automatica" Icon="settings" class="custom-button-dark-blue" Style="width: 250px" Disabled="@(disabledSelect || isSave)" />
+            </RadzenStack>
+        </RadzenColumn>
+        <RadzenColumn Size="6">
+            <RadzenStack Orientation="Orientation.Horizontal" JustifyContent="JustifyContent.End" Gap="0.5rem">
+                <RadzenButton Click="@((args) => Close())" Text="Regresar" Icon="arrow_back" />
+            </RadzenStack>
+        </RadzenColumn>
+    </RadzenRow>
+    </div>

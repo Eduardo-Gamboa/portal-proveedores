@@ -1,0 +1,62 @@
+﻿@namespace SupplierPortal.Components.Pages.Components
+@using SupplierPortal.Abstractions.Models
+@using System.Text.Json
+
+<div class="grid grid-cols-7 gap-2">
+    <div>
+        <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">Usuario:</RadzenText>
+        <RadzenTextBox @bind-Value="usersFilterModel.User" Placeholder="Buscar por usuario" Style="width: 100%" aria-label="Usuario" />
+    </div>
+    <div>
+        <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">Nombre:</RadzenText>
+        <RadzenTextBox @bind-Value="usersFilterModel.Name" Placeholder="Buscar por nombre" Style="width: 100%" aria-label="Nombre" />
+    </div>
+    <div>
+        <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">RFC:</RadzenText>
+        <RadzenTextBox @bind-Value="usersFilterModel.Rfc" Placeholder="Buscar por RFC" Style="width: 100%" aria-label="RFC" />
+    </div>
+    <div>
+        <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">Estado:</RadzenText>
+        <RadzenDropDown @bind-Value="usersFilterModel.Status" Placeholder="Todos" TValue="bool?" ValueProperty="@nameof(Status.Value)" Data="Status.All" Style="width: 100%; max-width: 400px;" Name="EstadoDropdown">
+            <Template>
+                <div class="flex flex-row items-center gap-2">
+                    @switch ((context as Status).Value)
+                    {
+                        case true:
+                            <div class="rounded-full h-[8px] w-[8px] bg-green-500"></div>
+                            break;
+                        case false:
+                            <div class="rounded-full h-[8px] w-[8px] bg-red-500"></div>
+                            break;
+                        default:
+                            <div class="rounded-full h-[8px] w-[8px] bg-blue-500"></div>
+                            break;
+                    }
+                    <span>@((context as Status).Text)</span>
+                </div>
+            </Template>
+        </RadzenDropDown>
+    </div>
+    <div>
+        <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">Rol:</RadzenText>
+        <RadzenDropDown @bind-Value="usersFilterModel.RoleIds" Multiple="true"  Placeholder="Todos" TextProperty="@nameof(Role.Nombre)" ValueProperty="@nameof(Role.Id)" Data="roles" Style="width: 100%; max-width: 400px;" Name="RolDropdown" />
+    </div>
+    <div>
+        <RadzenLabel Text="Fecha alta inicio:" Component="StartDateValue" />
+        <RadzenDatePicker DateFormat="yyyy-MM-dd" Max="GetMaxStartDate()" @bind-Value="usersFilterModel.StartDate" Name="StartDateValue" ShowCalendarWeek class="block mt-[4px]" />
+    </div>
+    <div>
+        <RadzenLabel Text="Fecha alta fin:" Component="EndDateValue" />
+        <RadzenDatePicker DateFormat="yyyy-MM-dd" Min="GetMinEndDate()" @bind-Value="usersFilterModel.EndDate" Name="EndDateValue" ShowCalendarWeek class="block mt-[4px]" />
+    </div>
+</div>
+<div class="flex flex-row gap-2 justify-end">
+    <button class="border border-turistore-dark-blue bg-white py-2 px-4 text-turistore-dark-blue rounded-md hover:drop-shadow-md" @onclick="OnClear">
+        <i class="fa-solid fa-filter-circle-xmark mr-2"></i>
+        Limpiar Filtros
+    </button>
+    <button class="bg-turistore-dark-blue py-2 px-4 text-white rounded-md hover:drop-shadow-md" @onclick="OnSearch">
+        <i class="fa-solid fa-magnifying-glass mr-2"></i>
+        Buscar
+    </button>
+</div>

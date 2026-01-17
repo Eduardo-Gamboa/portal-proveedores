@@ -1,0 +1,62 @@
+﻿@namespace SupplierPortal.Components.Pages.Components
+<div class="grid-cols-7 grid gap-2">
+    <div>
+        <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">No Orden</RadzenText>
+        <RadzenTextBox @bind-Value="@orderFilterModel.NoOrder" Placeholder="Buscar por orden" Style="width: 100%" aria-label="Usuario" />
+    </div>
+    <div>
+        <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">Plaza</RadzenText>
+        <RadzenDropDown AllowFiltering="true"
+                        AllowClear="true" Change="OnChangePlazas"
+                        FilterCaseSensitivity="FilterCaseSensitivity.CaseInsensitive" TextProperty="@nameof(ItemCombo.Name)" Multiple="true" Placeholder="Todos" ValueProperty="@nameof(ItemCombo.Value)" Data=@Plazas @bind-Value="@orderFilterModel.Plaza" Style="width: 100%; max-width: 400px;" />
+    </div>
+    <div>
+        <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">Sucursal</RadzenText>
+        <RadzenDropDown AllowFiltering="true"
+                        AllowClear="true"
+                        FilterCaseSensitivity="FilterCaseSensitivity.CaseInsensitive"  
+                        TextProperty="@nameof(ItemCombo.Name)" Multiple="true" 
+                        Placeholder="Todos" ValueProperty="@nameof(ItemCombo.Value)" Data=@Branchs @bind-Value="@orderFilterModel.Branch" Style="width: 100%; max-width: 400px;"  />
+    </div>    
+    <div>
+        <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">Tipo Orden</RadzenText>
+        <RadzenDropDown TextProperty="@nameof(ItemCombo.Name)" 
+                        Placeholder="Todos"
+                        AllowClear="true" 
+                        ValueProperty="@nameof(ItemCombo.Value)" Data=@OrderTypes @bind-Value="@orderFilterModel.OrderType" Style="width: 100%; max-width: 400px;" />
+    </div>
+    <div>
+        <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">Estado</RadzenText>
+        <RadzenDropDown TextProperty="@nameof(ItemCombo.Name)" 
+                        Placeholder="Todos" 
+                        AllowClear="true" 
+                        ValueProperty="@nameof(ItemCombo.Value)" Data=@Status @bind-Value="@orderFilterModel.Status" Multiple="true" Style="width: 100%; max-width: 400px;" />
+    </div>
+    <div>
+        <RadzenLabel Text="Fecha inicio:" Component="StartDateValue" />
+        <RadzenDatePicker @bind-Value="orderFilterModel.StartDate" TValue="DateTime?" Min="minFecha" Max="maxFecha" ShowCalendarWeek class="mt-[4px] block" DateFormat="dd/MM/yyyy" Name="DatePickerDateOnlyType" />
+        @if(orderFilterModel.StartDate is null)
+        {
+            <small class="text-red-500">Este campo es requerido</small>
+        }
+    </div>
+    <div>
+        <RadzenLabel Text="Fecha fin:" Component="EndDateValue" />
+        <RadzenDatePicker @bind-Value="orderFilterModel.EndDate" TValue="DateTime?" Min="GetMinEndDate()" Max="maxFecha" ShowCalendarWeek class="mt-[4px] block" DateFormat="dd/MM/yyyy" Name="DatePickerDateOnlyType" />
+        @if (orderFilterModel.EndDate is null)
+        {
+            <small class="text-red-500">Este campo es requerido</small>
+        }
+    </div>
+</div>
+<div class="flex flex-row justify-end gap-2">
+    <button class="border-turistore-dark-blue text-turistore-dark-blue rounded-md border bg-white px-4 py-2 hover:drop-shadow-md" @onclick="OnClearClick">
+        <i class="fa-solid fa-filter-circle-xmark mr-2"></i>
+        Limpiar Filtros
+    </button>
+    <button class="bg-turistore-dark-blue rounded-md px-4 py-2 text-white hover:drop-shadow-md" @onclick="OnSearch" disabled="@BlockSubmit">
+        <i class="fa-solid fa-magnifying-glass mr-2"></i>
+        Buscar
+    </button>
+</div>
+

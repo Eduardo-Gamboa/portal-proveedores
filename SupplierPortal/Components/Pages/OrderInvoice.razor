@@ -1,0 +1,60 @@
+﻿@page "/orderInvoice"
+@attribute [Authorize]
+@inject Radzen.DialogService DialogService
+@inject NavigationManager Navigation
+@inject IFileServices FileServices
+@inject ISapService SapServices
+<PageTitle>Cargar archivos de factura</PageTitle>
+ @if (errorMessage != string.Empty)
+{
+    <RadzenAlert AlertStyle="AlertStyle.Danger" ShowIcon="false" Variant="Variant.Filled" AllowClose="true" Close="() => errorMessage = string.Empty" Shade="Shade.Lighter">
+        @((MarkupString)errorMessage)
+    </RadzenAlert>
+}
+@if (isLoad)
+{
+    <RadzenAlert AlertStyle="AlertStyle.Info" AllowClose="false" ShowIcon="false" Variant="Variant.Filled" Shade="Shade.Lighter">
+        <i class="fa-solid fa-circle-notch animate-spin mr-4"></i> Validando
+    </RadzenAlert>
+}
+<RadzenRow Gap="0rem" RowGap="1rem">
+    <RadzenColumn Size="6">           
+        <RadzenStack >
+            <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">Cargar XML</RadzenText>
+            <RadzenUpload                       
+                        Auto="false" 
+                        Multiple="false" 
+                        Icon="upload" 
+                        ChooseText="Seleccionar archivo XML"
+                        Accept=".xml"
+                        Disabled="@isLoad"
+                        Change=@(args => OnChange(args,"xml"))
+                        InputAttributes="@(new Dictionary<string,object>(){ { "aria-label", "xml" }})"                          
+                          />
+        </RadzenStack>           
+    </RadzenColumn>
+    <RadzenColumn Size="6">           
+        <RadzenStack Variant="Variant.Outlined">
+            <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">Cargar PDF</RadzenText>
+            <RadzenUpload Auto="false"
+                    Multiple="false"
+                    Icon="upload"
+                    ChooseText="Seleccionar archivo PDF" 
+                    Accept=".pdf"
+                          Disabled="@isLoad"
+                    Change=@(args => OnChange(args, "pdf")) 
+                    InputAttributes="@(new Dictionary<string,object>(){ { "aria-label", "select file" }})"                            
+                    />                     
+        </RadzenStack>           
+    </RadzenColumn>        
+</RadzenRow>
+    
+<RadzenStack Orientation="Orientation.Horizontal" JustifyContent="JustifyContent.End" Gap="0.5rem">
+    <RadzenButton Click="@((args) => OpenDetailsInvoice())"  class="custom-button-green" Text="Subir" Icon="upload" Disabled ="@disableUpload"  />
+    <RadzenButton Click="@((args) => Close())" Text="Regresar" Icon="arrow_back" />
+</RadzenStack>
+    
+
+
+
+

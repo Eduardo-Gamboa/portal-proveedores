@@ -1,0 +1,125 @@
+﻿@page "/invoice-details/{UUID}"
+@using SupplierPortal.HttpSap.Interfaces
+@using SupplierPortal.HttpSap.Models
+@inject IJSRuntime JSRuntime
+@inject NavigationManager Navigation
+@inject IPaymentsService paymentService
+@inject IMIROServices miroServices
+@inject ISapService sapService
+@inject IAccountService AccountService
+
+<PageTitle>@PageTitle</PageTitle>
+<div class="flex flex-col gap-2">
+    <h1 class="uppercase text-2xl text-gray-500 font-bold underline">UUID: @Invoice?.UUID</h1>
+    <div class="flex flex-row justify-between gap-2">
+        <label>
+            <strong>Número de referencia:</strong>&nbsp;@Invoice?.NoReferencia
+        </label>
+        <label>
+            <strong>Fecha y hora:</strong>&nbsp;@Invoice?.FechaEmision.ToString("dd/MM/yyyy hh:mm tt")
+        </label>
+        <label>
+            <strong>Moneda:</strong>&nbsp;@Invoice?.Moneda
+        </label>
+        <label>
+            <strong>RFC Emisor:</strong>&nbsp;@Invoice?.RFCEmisor
+        </label>
+        <label>
+            <strong>RFC Receptor:</strong>&nbsp;@Invoice?.RFCReceptor
+        </label>
+        <label>
+            <strong>Estado:</strong>&nbsp;@Status
+        </label>
+    </div>
+    <h1 class="uppercase text-2xl text-gray-700 font-bold">Total: @Invoice?.Importe.ToString("C2")</h1>
+    <h1 class="text-2xl text-gray-600 font-bold mt-2">Documentos Relacionados</h1>
+    <hr />
+    <div class="flex flex-col">
+        <h1 class="bg-turistore-dark-blue p-2 uppercase text-white text-center font-bold">pagos relacionados</h1>
+        <table>
+            <thead>
+                <tr class="bg-turistore-dark-blue text-white">
+                    <th>No.</th>
+                    <th>Fecha pago</th>
+                    <th>UUID</th>
+                    <th>Serie</th>
+                    <th>Moneda</th>
+                    <th>Tipo Cambio</th>
+                    <th>Saldo Pagado</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (paymentComplementDetails.Count > 0)
+                {
+                    @foreach (var item in paymentComplementDetails.Select((payment, index) => (payment, index)))
+                    {
+                        var payment = item.payment;
+                        var index = item.index + 1;
+                        <tr>
+                            <td class="text-center">@index</td>
+                            <td class="text-center">@payment.FechaPago.ToString("dd/MM/yyyy")</td>
+                            <td class="text-center">@payment.UUID</td>
+                            <td class="text-center">@payment.Serie</td>
+                            <td class="text-center">@payment.Moneda</td>
+                            <td class="text-center">@payment.TipoCambio</td>
+                            <td class="text-center">@payment.ImportePagado.ToString("C2")</td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="7" class="p-2 text-center border-b-2">
+                            No hay elementos
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+    <div class="flex flex-col">
+        <h1 class="bg-turistore-dark-blue p-2 uppercase text-white text-center font-bold">notas de crédito</h1>
+        <table>
+            <thead>
+                <tr class="bg-turistore-dark-blue text-white">
+                    <th>No.</th>
+                    <th>RFC Emisor</th>
+                    <th>Número de referencia</th>
+                    <th>UUID</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (creditNotes.Count > 0)
+                {
+                    @foreach (var item in creditNotes.Select((note, index) => (note, index)))
+                    {
+                        var note = item.note;
+                        var index = item.index + 1;
+                        <tr>
+                            <td class="text-center">@index</td>
+                            <td class="text-center">@note.RFCEmisor</td>
+                            <td class="text-center">@note.NoReferencia</td>
+                            <td class="text-center">@note.UUID</td>
+                            <td class="text-center">@note.Importe.ToString("C2")</td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="5" class="p-2 text-center border-b-2">
+                            No hay elementos
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+    <div class="flex flex-row justify-end">
+        <NavLink class="bg-turistore-orange text-white p-2 rounded-md hover:text-white" href="/invoices">
+            <i class="fa-solid fa-arrow-left mr-2"></i>
+            Regresar
+        </NavLink>
+    </div>
+</div>

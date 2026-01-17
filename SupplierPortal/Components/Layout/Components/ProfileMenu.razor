@@ -1,0 +1,30 @@
+﻿@namespace SupplierPortal.Components.Layout.Components
+@using SupplierPortal.Abstractions.Models
+
+<ul>
+    <li class="p-4">
+        <small class="font-bold text-gray-600">Perfil: @user?.Rol</small>
+        <br />
+        <small class="text-gray-500">Usuario: @user?.Usuario</small>
+        <br />
+        <small class="text-gray-500">Nombre: @user?.Nombre</small>
+        <br />
+        <small class="text-gray-500">Correo: @user?.Correo</small>
+    </li>
+    <hr />
+    <li class="p-4 cursor-pointer hover:bg-gray-200" @onclick="OnLogout">
+        <i class="fa-solid fa-right-from-bracket mr-2"></i>
+        Cerrar sesión
+    </li>
+</ul>
+
+@code {
+    [Parameter]
+    public User? user { get; set; }
+    [Parameter]
+    public Func<Task> OnLogout { get; set; } = async () => await Task.CompletedTask;
+    private void CallLogout()
+    {
+        OnLogout.Invoke();
+    }
+}

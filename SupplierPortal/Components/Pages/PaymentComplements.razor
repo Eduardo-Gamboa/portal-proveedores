@@ -1,0 +1,117 @@
+﻿@page "/payments"
+@using SupplierPortal.Abstractions.Models
+@using SupplierPortal.Components.Pages.Components
+@inject IFileServices FileServices
+@inject IPaymentsService PaymentsService
+@attribute [Authorize]
+
+<PageTitle>@PageTitle</PageTitle>
+<div class="flex flex-col gap-4">
+    @if (successMessage != string.Empty)
+    {
+        <RadzenAlert AlertStyle="AlertStyle.Success" ShowIcon="false" Variant="Variant.Filled" AllowClose="true" Close="() => errorMessage = string.Empty" Shade="Shade.Lighter">
+            @successMessage
+        </RadzenAlert>
+    }
+
+    @if (errorMessage != string.Empty)
+    {
+        <RadzenAlert AlertStyle="AlertStyle.Danger" ShowIcon="false" Variant="Variant.Filled" AllowClose="true" Close="() => errorMessage = string.Empty" Shade="Shade.Lighter">
+            @((MarkupString)errorMessage)
+        </RadzenAlert>
+    }
+
+    @if (isLoad)
+    {
+        <RadzenAlert AlertStyle="AlertStyle.Info" AllowClose="false" ShowIcon="false" Variant="Variant.Filled" Shade="Shade.Lighter">
+            <i class="fa-solid fa-circle-notch mr-4 animate-spin"></i> Validando
+        </RadzenAlert>
+    }
+    <div class="mt-4">
+        <div class="flex justify-between">
+            <span class="text-3xl font-bold text-gray-600">Cargar complemento de pago</span>
+        </div>
+        <hr />
+    </div>
+    <RadzenRow Gap="0rem" RowGap="1rem">
+        <RadzenColumn Size="6">           
+            <RadzenStack >
+                <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">Cargar XML</RadzenText>            
+                <RadzenUpload  @ref="@upXMLFile" Auto="false"
+                                Multiple="false"
+                                Icon="upload"
+                                ChooseText="Seleccionar archivo XML"
+                                Accept=".xml"
+                                Disabled="@isLoad"
+                                Change=@(args => OnChange(args,"xml"))
+                                />           
+            </RadzenStack>           
+    </RadzenColumn>
+    <RadzenColumn Size="4">
+            <RadzenStack>
+                <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">Cargar PDF</RadzenText>
+                <RadzenUpload @ref="@upPDFFile" Auto="false"
+                                Multiple="false"
+                                Icon="upload"
+                                ChooseText="Seleccionar archivo PDF"
+                                Accept=".pdf"
+                                Disabled="@isLoad"
+                                Change=@(args => OnChange(args, "pdf"))
+                                />                                                
+            </RadzenStack>           
+        </RadzenColumn>
+        <RadzenColumn Size="4">
+            <RadzenStack>
+               
+                <RadzenButton class="custom-button-green" Text="Validar" Icon="check_circle" Disabled="@disableUpload" Click="Validate" />
+            </RadzenStack>
+        </RadzenColumn>
+    </RadzenRow>   
+    
+    <RadzenDataGrid TItem="PaymentValidate" Density="Density.Compact" ShowPagingSummary="true" AllowColumnResize="true"
+                    GridLines="DataGridGridLines.Horizontal" EmptyText="" Style="max-height:420px" @ref="grdPayments" Data="@dataPayments">
+        <Columns>
+            <RadzenDataGridColumn Title="Documentos relacionados - Folios de Operación" TextAlign="TextAlign.Center">
+                <Columns>
+                    <RadzenDataGridColumn TItem="PaymentValidate" Property="@nameof(PaymentValidate.Serie)" Title="Serie" Width="50px" />
+                    <RadzenDataGridColumn TItem="PaymentValidate" Property="@nameof(PaymentValidate.Folio)" Title="Folio" Width="50px" />
+                    <RadzenDataGridColumn TItem="PaymentValidate" Property="@nameof(PaymentValidate.UUID)" Title="UUID" >
+                        <Template Context="data">
+                            <div style="white-space: normal; word-wrap: break-word;">
+                                @data.UUID
+                            </div>
+                        </Template>
+                    </RadzenDataGridColumn>
+                    <RadzenDataGridColumn TItem="PaymentValidate" Property="@nameof(PaymentValidate.NumeroDocumento)" Title="Número Documento" />
+                    <RadzenDataGridColumn TItem="PaymentValidate" Property="@nameof(PaymentValidate.Importe)" Title="Importe" FormatString="{0:C}" Width="50px" />
+                    <RadzenDataGridColumn TItem="PaymentValidate" Property="@nameof(PaymentValidate.Estado)" Title="Estado" Width="50px">
+                        <Template Context="data">
+                            @if (!data.Estado)
+                            {
+                                <div class="h-[20px] w-[20px] rounded-full bg-red-500"></div>
+                            }
+                            else
+                            {
+                                <div class="h-[20px] w-[20px] rounded-full bg-green-500"></div>
+                            }
+                        </Template>
+                        </RadzenDataGridColumn>
+                    <RadzenDataGridColumn TItem="PaymentValidate" Property="@nameof(PaymentValidate.Mensaje)" Title="Mensaje Error" >
+                        <Template Context="data">
+                            <div style="white-space: normal; word-wrap: break-word;">
+                                @data.Mensaje
+                            </div>
+                        </Template>
+                    </RadzenDataGridColumn>
+                </Columns>
+            </RadzenDataGridColumn>
+          
+        </Columns>
+    </RadzenDataGrid>
+
+
+    <RadzenStack Orientation="Orientation.Horizontal" JustifyContent="JustifyContent.Start" Gap="0.5rem">
+        <RadzenButton class="custom-button-green" Text="Guardar" Icon="save" Disabled="@CantSave" Click="Save" />
+    </RadzenStack>
+
+</div>

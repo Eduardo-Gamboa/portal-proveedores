@@ -1,0 +1,58 @@
+﻿@page "/invoices"
+@inject ILogger<Invoices> logger
+@attribute [Authorize]
+@inject NavigationManager Navigation
+@using SupplierPortal.Components.Pages.Components
+@using SupplierPortal.HttpSap.Models
+@inject IAccountService AccountService
+@inject IJSRuntime JS
+@inject ISapService SapServices
+
+<PageTitle>@PageTitle</PageTitle>
+
+<div class="flex flex-col gap-4">
+    <InvoicesFilterForm invoicesFilterModel="filterModel" OnSearch="PerformSearch" OnClear="ClearSearch"></InvoicesFilterForm>
+    @if (errorMessage != string.Empty)
+    {
+        <RadzenAlert AlertStyle="AlertStyle.Danger" ShowIcon="false" Variant="Variant.Filled" AllowClose="true" Close="() => errorMessage = string.Empty" Shade="Shade.Lighter">
+            @errorMessage
+        </RadzenAlert>
+    }
+    <div class="mt-4">
+        <div class="flex justify-between">
+            <span class="text-3xl font-bold text-gray-600">Listado de facturas</span>
+        </div>
+        <hr />
+        @if (isSupplinerNameVisible)
+        {
+            <div class="mt-4">
+                <span class="text-xl font-bold text-gray-600">Proveedor:</span>
+                <span class="text-turistore-orange text-xl font-bold">@providerName</span>
+            </div>
+        }
+        <RadzenDataGrid style="min-height: 335px;" @ref="grdInvoices" AllowColumnResize="true" AllowSorting="true" AllowPaging="true" AllowRowSelectOnRowClick="false"
+                        PageSize="10"
+                        Data="@dataInvoices" TItem="SupplierPortal.Abstractions.Models.SAPInvoice"
+                        IsLoading=@isLoading
+                        Sort="@ShowLoading"
+                        Page="@ShowLoading"
+                        Group="@ShowLoading"
+                        Filter="@ShowLoading"
+                        ExpandMode="DataGridExpandMode.Single"
+                        EmptyText="No hay registros para mostrar">
+            <Columns>
+                <RadzenDataGridColumn Title="Detalle">
+                    <Template Context="data">
+                        <RadzenButton Disabled="data.EsEgreso" Click=@(() => OpenInvoice(data)) ButtonStyle="ButtonStyle.Info" Variant="Variant.Flat" Shade="Shade.Lighter" Icon="visibility" class="rz-m-1" />
+                    </Template>
+                </RadzenDataGridColumn>
+                <RadzenDataGridColumn Property="@nameof(SAPInvoice.NoReferencia)" Title="No. Referencia" />
+                <RadzenDataGridColumn Property="@nameof(SAPInvoice.UUID)" Title="UUID" />
+                <RadzenDataGridColumn Property="@nameof(SAPInvoice.TipoComprobante)" Title="Tipo de comprobante" />
+                <RadzenDataGridColumn Property="@nameof(SAPInvoice.Importe)" Title="Importe" FormatString="{0:C2}" />
+                <RadzenDataGridColumn Property="@nameof(SAPInvoice.FechaEmision)" Title="Fecha Emisión" FormatString="{0:dd/MM/yyyy}" />
+                <RadzenDataGridColumn Property="@nameof(SAPInvoice.TieneComplemento)" Title="Complemento de Pago" />
+            </Columns>
+        </RadzenDataGrid>
+    </div>
+</div>

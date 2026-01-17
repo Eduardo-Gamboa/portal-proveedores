@@ -1,0 +1,10 @@
+================================================================================
+DIAGNOSTICO DE DUPLICADOS POST-DEPLOYMENT
+================================================================================
+
+Race conditions: 4 UUIDs
+Reintentos legitimos: 0 UUIDs
+Indeterminados: 2 UUIDs
+
+TIPO PREDOMINANTE: RACE CONDITION
+SOLUCION: sp_getapplock

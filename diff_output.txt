@@ -1,0 +1,57 @@
+diff --git a/SupplierPortal.Core/Services/FileServices.cs b/SupplierPortal.Core/Services/FileServices.cs
+index 41252ee..a075d7f 100644
+--- a/SupplierPortal.Core/Services/FileServices.cs
++++ b/SupplierPortal.Core/Services/FileServices.cs
+@@ -16,17 +16,20 @@ namespace SupplierPortal.Core.Services
+           private readonly IPacServices _pacServices;
+           private readonly IAccountService _accountServices;
+           private readonly ISapService _sapServices;
++          readonly IMIROServices _mIROServices;
+           /// <summary>
+           /// Inicializa una nueva instancia de <see cref="FileServices"/>
+           /// </summary>
+           /// <param name="blobStorage">The BLOB storage.</param>
+-          public FileServices(IDataSettingsServices settings, IDbConnectContext dbConnectContext, IPacServices pacServices, IAccountService accountServices, ISapService sapServices)
++          public FileServices(IDataSettingsServices settings, IDbConnectContext dbConnectContext, IPacServices pacServices, IAccountService accountServices, ISapService sapServices
++                , IMIROServices mIROServices)
+           {
+                _settings = settings;
+                _dbConnectContext = dbConnectContext;
+                _pacServices = pacServices;
+                _sapServices = sapServices;
+                _accountServices = accountServices;
++               _mIROServices = mIROServices;
+           }
+           /// <summary>
+           /// Exports the excel.
+@@ -284,6 +287,30 @@ namespace SupplierPortal.Core.Services
+                          await _settings.WriteLogInvoice(user.Usuario, invoiceTaxDetails.Message, documentXML, false);
+                          return new InvoiceResponse(invoiceTaxDetails.Message);
+                     }
++
++                    var invoice = await _mIROServices.GetInvoice(invoiceResponse.Invoice.Comprobante.Complemento.TimbreFiscalDigital.UUID);
++                    if (invoice.Result && invoice.Data != null && invoice.Data.Result != null && invoice.Data.Result.Count > 0)
++                    {
++                         string duplicateMsg = $"El comprobante fiscal digital {invoiceResponse.Invoice.Comprobante.Complemento.TimbreFiscalDigital.UUID} ya se encuentra registrado con la factura {invoice.Data.Result[0].SupplierInvoice} del ejercicio {invoice.Data.Result[0].FiscalYear}. (Referencia: {invoice.Data.Result[0].AssignmentReference})";
++                         await _settings.WriteLogInvoice(user.Usuario, duplicateMsg, documentXML, false);
++                         return new InvoiceResponse() { Result = false, Message = duplicateMsg };
++                    }
++                    if(esNotaCredito)
++                    {
++                         if (invoiceResponse.Invoice.Comprobante.CfdiRelacionados == null || !invoiceResponse.Invoice.Comprobante.CfdiRelacionados.CfdiRelacionado.Any())
++                              return new InvoiceResponse() { Result = false, Message = "El XML de la nota de crédito no cuenta con la información de 'CFDI Relacionados', la cual es obligatoria." };
++                         
++                         var uuidRelacionado = invoiceResponse.Invoice.Comprobante.CfdiRelacionados.CfdiRelacionado[0].UUID;
++                         var devolucion = await _mIROServices.GetInvoice(uuidRelacionado);
++                         
++                         if (!devolucion.Result || devolucion.Data == null || devolucion.Data.Result == null || devolucion.Data.Result.Count == 0)
++                         {
++                              string notFoundMsg = $"El comprobante fiscal digital relacionado {uuidRelacionado} no se encuentra registrado en el sistema. Es necesario que la factura original esté procesada antes de registrar una nota de crédito.";
++                              await _settings.WriteLogInvoice(user.Usuario, notFoundMsg, documentXML, false);
++                              return new InvoiceResponse() { Result = false, Message = notFoundMsg };
++                         }
++                    }
++
+                     var responseDetails = await _sapServices.GetOrderDetailsComparisonData(orders, orders[0].TipoOrden);
+                     if (responseDetails == null)
+                     {

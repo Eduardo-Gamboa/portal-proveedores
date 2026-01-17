@@ -1,0 +1,21 @@
+================================================================================
+REPORTE DE ANÁLISIS DE FACTURAS DUPLICADAS
+Fecha: 2025-10-30 08:54:29
+================================================================================
+
+Total de registros duplicados: 2,003
+Total de UUIDs únicos: 444
+Registros sobrantes (a eliminar): 1,559
+
+TOP 10 UUIDs MÁS DUPLICADOS:
+--------------------------------------------------------------------------------
+ 1. 39ED5E49-412E-415E-99F7-B267141B5011 - 39 duplicados
+ 2. 78b07786-1a1e-4f83-a157-9da3c77fcfc9 - 26 duplicados
+ 3. B2CDAC7D-E0EC-457C-A2A9-FE6D5C94C32D - 26 duplicados
+ 4. B0976246-B750-46CA-9C99-9C5C432C587D - 24 duplicados
+ 5. 76721A0B-1223-45C2-97FA-7D1927BACE77 - 24 duplicados
+ 6. 306EF4CD-E3CE-49EE-AE23-0A359B7CEC39 - 21 duplicados
+ 7. ff4ca072-d21b-4ff7-9d40-a3f5dbc76a3b - 19 duplicados
+ 8. A3F8AAAF-BC7F-41A2-815A-0957907B70E0 - 18 duplicados
+ 9. D55D48CC-A7A0-49FF-B99A-60772D47E54B - 18 duplicados
+10. 345B7AB3-F2A7-4379-ADB5-95763B739635 - 18 duplicados

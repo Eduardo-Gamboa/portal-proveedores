@@ -1,0 +1,67 @@
+﻿@inherits LayoutComponentBase
+@using SupplierPortal.Components.Layout.Components
+@using Microsoft.AspNetCore.Components.Authorization
+@inject NavigationManager Navigation
+@inject AuthenticationStateProvider AuthenticationStateProvider
+
+@inject IAccountService AccountService
+@inject ILogger<MainLayout> Logger
+@attribute [Authorize]
+
+<div class="flex flex-row h-full">
+    @if (showSidebar)
+    {
+        <div class="min-w-[15%] h-full flex flex-col">
+            <div class="bg-turistore-dark-blue p-4 h-[80px]">
+                <img src="/image/logos-turistore-blanco.svg" alt="logotipo" class="w-full h-full" />
+            </div>
+            <div class="bg-turistore-light-blue grow flex flex-col h-full">
+                <CascadingValue Value="@this" TValue="MainLayout">
+                    <CascadingValue Value="@SelectedProvider">
+                        <NavMenu></NavMenu>
+                    </CascadingValue>
+                </CascadingValue>
+                <div class="absolute bottom-0 text-slate-200 p-2">
+                    <label>@version</label>
+                </div>
+            </div>
+        </div>
+    }
+
+    <div class="flex flex-col w-full">
+        <div class="min-h-[80px] bg-white flex justify-between flex items-center pl-2">
+            <div class="flex ">
+                <button class="rounded-full cursor-pointer p-2 hover:bg-slate-100" @onclick="ToggleSidebar">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <div style="margin-left:20px">
+                    <h1 class="text-3xl">@selectedTitle</h1>
+
+                </div>
+            </div>
+            <div class="h-full" id="profileMenuContainer" @onclick="ToggleProfileMenu" data-test-id="profile-toggler">
+                <div class="flex flex-row items-center cursor-pointer hover:bg-gray-200 p-2 h-full">
+                    <div class="mr-4 flex flex-col text-right font-semibold cursor-pointer">
+                        <label class="cursor-pointer">@user?.Nombre</label>
+                        <label class="cursor-pointer">@user?.Usuario</label>
+                    </div>
+                    <div class="p-2">
+                        <i class="fa-solid fa-user text-4xl text-turistore-orange"></i>
+                    </div>
+                </div>
+                <div id="profileMenu" class="@GetProfileMenuVisibilityClass() bg-white border border-slate-200 absolute rounded-md min-w-[250px] z-40" style="top: 65px; right: 10px">
+                    <ProfileMenu OnLogout="OnLogout" user="user"></ProfileMenu>
+                </div>
+            </div>
+        </div>
+
+        <CascadingValue Value="SelectedProvider" Name="SelectedProvider" IsFixed="false">
+            <CascadingValue Value="PageBreadcrumbs">
+                <Breadcrumb Breadcrumbs="PageBreadcrumbs" />
+                <div class="p-4 max-h-full overflow-y-auto">
+                    @Body
+                </div>
+            </CascadingValue>
+        </CascadingValue>
+    </div>
+</div>

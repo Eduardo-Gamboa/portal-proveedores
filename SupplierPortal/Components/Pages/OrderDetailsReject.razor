@@ -1,0 +1,44 @@
+﻿@page "/ordersDetailsReject"
+@using SupplierPortal.Components.Pages.Components
+@attribute [Authorize]
+@inject IOrderServices OrderServices
+@inject Radzen.DialogService dialogService
+@inject NavigationManager Navigation
+<PageTitle>Motivo de rechazo</PageTitle>
+<Loader IsVisible="isSending" />
+@if (successMessage != string.Empty)
+{
+    <RadzenAlert AlertStyle="AlertStyle.Success" ShowIcon="false" Variant="Variant.Filled" AllowClose="true" Close="() => errorMessage = string.Empty" Shade="Shade.Lighter">
+        @successMessage
+    </RadzenAlert>
+}
+@if (errorMessage != string.Empty)
+{
+    <RadzenAlert AlertStyle="AlertStyle.Danger" ShowIcon="false" Variant="Variant.Filled" AllowClose="true" Close="() => errorMessage = string.Empty" Shade="Shade.Lighter">
+        @errorMessage
+    </RadzenAlert>
+}
+<div class="flex flex-col gap-4">
+
+    <div class="mt-4">
+        <div>
+            <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">Motivo</RadzenText>              
+            <RadzenTextArea @bind-Value=@message Placeholder="Escribir motivo de rechazo" Style="height: 170px;width: 500px" MaxLength="@maxLength" />            
+        </div>
+    </div>
+    
+    <div class="mt-4">
+        <div class="flex justify-between">
+            <button class="mb-2 rounded-md bg-red-500 px-4 py-2 text-white hover:text-white hover:drop-shadow-md" @onclick="Close">
+                    <i class="fa-solid fa-xmark mr-2"></i>
+                Cancelar
+            </button>
+            <button class="mb-2 rounded-md bg-green-500 px-4 py-2 text-white hover:text-white hover:drop-shadow-md" @onclick="Send">
+                <i class="fa-solid fa-envelope mr-2"></i>
+                Enviar
+            </button>
+        </div>
+        <hr />
+    </div>
+</div>
+

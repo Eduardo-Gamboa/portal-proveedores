@@ -1,0 +1,63 @@
+﻿@using SupplierPortal.Abstractions.Interfaces
+@inject INotificationsServices notificaciones
+
+<RadzenRow>
+    <RadzenColumn Size="12">
+        <span class="text-3xl text-turistore-dark-blue font-bold"> Notificaciones</span>
+
+        @if (errorMessage != string.Empty)
+        {
+            <RadzenAlert AlertStyle="AlertStyle.Danger" AllowClose="true" Close="() => errorMessage = string.Empty" ShowIcon="false" Variant="Variant.Flat" Shade="Shade.Lighter">
+                @errorMessage
+            </RadzenAlert>
+        }
+        <RadzenRow>
+            @foreach (var notificacion in notificacionesList)
+            {
+                <RadzenColumn Size="12" class="mt-3">
+                    <div class="notification-card" @onclick="() => ToggleExpand(notificacion.gcs_Folio)"
+                            style="margin: 0 auto; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); border-radius: 8px; overflow: hidden; background-color: #fff;">
+
+                        <!-- Header condicional -->
+                        <div style="@(notificacion.gcs_Tipo == "A" ? "background-color: #d14a50;" : "background-color: #2b61db;") padding: 10px; color: white; width: 100%;">
+                            <RadzenText Text=@(notificacion.gcs_Tipo == "A" ? "Advertencia" : "Aviso")
+                                        TextStyle="Radzen.Blazor.TextStyle.H5"
+                                        TagName="Radzen.Blazor.TagName.H2"
+                                        Style="color: white; font-weight: bold;" />
+                        </div>
+
+                        <!-- Cuerpo del modal con altura máxima -->
+                        <div class="notification-content" style="@(expandedCards.Contains(notificacion.gcs_Folio) ? "" : "max-height: 150px;") overflow: hidden;">
+                            <div style="padding: 20px;">
+                                <RadzenText Text=@($"{notificacion.gcs_Titulo}") TextStyle="Radzen.Blazor.TextStyle.H5" TagName="Radzen.Blazor.TagName.H2" />
+                                <RadzenText Text=@($"{notificacion.gcs_FechaAlta}") TextStyle="Radzen.Blazor.TextStyle.Body2" TagName="Radzen.Blazor.TagName.P" />
+
+                                <div class="mb-2">
+                                    @((MarkupString)notificacion.gcs_Descripcion)
+                                </div>
+
+                                @if (!string.IsNullOrEmpty(notificacion.gcs_Imagen))
+                                {
+                                    <div class="mt-4">
+                                        <a href="@notificacion.gcs_Imagen" download="@notificacion.gcs_Imagen" style="color: rgb(14, 165, 233);">
+                                            <i class="fas fa-download" style="margin-right: 5px;"></i> Descargar archivo adjunto
+                                        </a>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+
+                        <!-- Botón para expandir/cerrar -->
+                        <div class="flex flex-row gap-2 justify-end p-4">
+                            <button class="border border-turistore-dark-blue bg-white py-2 px-4 text-turistore-dark-blue rounded-md hover:drop-shadow-md">
+                                @(expandedCards.Contains(notificacion.gcs_Folio) ? "Ver menos" : "Ver más")
+                            </button>
+                        </div>
+
+                    </div>
+                </RadzenColumn>
+            }
+        </RadzenRow>
+        
+    </RadzenColumn>
+</RadzenRow>

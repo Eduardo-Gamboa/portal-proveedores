@@ -1,0 +1,96 @@
+﻿@page "/orders"
+@using SupplierPortal.Components.Pages.Components
+@using SupplierPortal.Core.Services
+@inherits LayoutComponentBase
+@inject NavigationManager Navigation
+@inject Radzen.DialogService DialogService
+@inject HttpClient httpClient
+@inject IJSRuntime JS
+@inject IFileServices FileServices
+@inject ISapService SapServices
+@inject IDataSettingsServices DataServices
+@inject IAccountService AccountService
+@inject AppStateService AppStateService
+@attribute [Authorize]
+
+<PageTitle>@pageTitle</PageTitle>
+<div class="flex flex-col gap-4">
+    <OrdersFilterForms orderFilterModel="filterModel" OnSearch="PerformSearch" OnClear="ClearSearch" />
+    @if (errorMessage != string.Empty)
+    {
+        <RadzenAlert AlertStyle="AlertStyle.Danger" ShowIcon="false" Variant="Variant.Filled" AllowClose="true" Close="() => errorMessage = string.Empty" Shade="Shade.Lighter">
+            @errorMessage
+        </RadzenAlert>
+    }
+    <div class="mt-4">
+        <div class="flex justify-between">
+            <span  class="text-3xl font-bold text-gray-600">Listado de órdenes de compra</span>
+            @if (isInvoiceVisible)
+            {
+                <button class="mb-2 rounded-md bg-green-500 px-4 py-2 text-white hover:text-white hover:drop-shadow-md" @onclick="OpenInvoice">
+                    <i class="fa-solid fa-upload mr-2"></i>            
+                    Factura
+                </button>       
+            }
+        </div>
+        <hr />
+    </div>  
+@if (isSupplinerNameVisible)
+{
+    <div class="mt-4">
+        <span class="text-xl font-bold text-gray-600">Proveedor:</span>
+        <span class="text-turistore-orange text-xl font-bold">@providerName</span>
+        <hr />
+    </div>
+}
+
+
+    <RadzenDataGrid style="min-height: 335px;" @ref="grdOrders" @bind-Value=@selectedOrders
+                    AllowColumnResize="true" AllowSorting="true" AllowPaging="true" AllowRowSelectOnRowClick="false"
+                    PageSize="10" SelectionMode="DataGridSelectionMode.Multiple"                    
+                    Data="@dataOrders" TItem="SupplierPortal.Abstractions.Models.SAPOrder"                    
+                    IsLoading=@isLoading
+                    Sort="@ShowLoading" 
+                    Page="@ShowLoading" 
+                    Group="@ShowLoading" 
+                    Filter="@ShowLoading" 
+                    ExpandMode="DataGridExpandMode.Single"
+                    EmptyText="No hay registros para mostrar">
+        <Columns>
+            <RadzenDataGridColumn Sortable="false" Filterable="false" Width="50px">
+                <Template Context="data">            
+                    <RadzenCheckBox TValue="bool" @bind-Value="data.Seleccionada"
+                                    Disabled="@(data.Estado != "Entregado" && data.Estado != "Entregado Parcial" && data.Estado != "Facturado Parcial" && data.Estado != "Entregado-Facturado Parcial")"
+                                    Change="@(args => OnSelectOrder(data, args))" />
+                </Template>
+            </RadzenDataGridColumn>
+            <RadzenDataGridColumn Filterable="false" Sortable="false" Property="Detalle" Title="Detalle" Width="100px">
+                <Template Context="data">
+                    <RadzenButton ButtonStyle="ButtonStyle.Info" Variant="Variant.Flat" Shade="Shade.Lighter" Icon="visibility" class="rz-m-1"
+                                  Click=@(() => OpenOrder(data)) />
+                </Template>
+            </RadzenDataGridColumn>        
+            <RadzenDataGridColumn Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrder.NoOrden)" Filterable="false" Title="No Orden"/>               
+            <RadzenDataGridColumn Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrder.RazonSocial)" Title="Razón Social" />            
+            <RadzenDataGridColumn Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrder.PlazaDescripcion)" Title="Plaza"/>                
+            <RadzenDataGridColumn Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrder.SucursalDescripcion)" Title="Sucursal" />
+            <RadzenDataGridColumn Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrder.Moneda)" Title="Moneda"/>                
+            <RadzenDataGridColumn Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrder.FechaCreacion)" FormatString="{0:dd/MM/yyyy}" Title=" Fecha Creación" />
+            <RadzenDataGridColumn Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrder.FechaEntrega)" FormatString="{0:dd/MM/yyyy}" Title=" Fecha Entrega" />
+            <RadzenDataGridColumn Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrder.TipoOrdenDescripcion)" Title="Tipo Orden" />
+            <RadzenDataGridColumn Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrder.Importe)" FormatString="{0:C}" Title="Importe"/>            
+            <RadzenDataGridColumn Property="@nameof(SupplierPortal.Abstractions.Models.SAPOrder.Estado)" Title="Estado"/>                            
+
+        </Columns>
+        <FooterTemplate>
+            <RadzenStack Orientation="Orientation.Horizontal" JustifyContent="JustifyContent.Right" AlignItems="AlignItems.End" Gap="1rem;" Wrap="FlexWrap.Wrap">
+                <RadzenLabel Text="Exportar tabla" />
+                <RadzenButton Icon="grid_on" Text="xls" Click="@(args => Export("excel"))" class="custom-button-dark-blue" />
+                <RadzenButton Icon="picture_as_pdf" Text="pdf" Click="@(args => Export("csv"))" class="custom-button-dark-blue" />
+            </RadzenStack>
+        </FooterTemplate>
+        <LoadingTemplate>
+            <RadzenProgressBarCircular ProgressBarStyle="ProgressBarStyle.Primary" Value="100" ShowValue="false" Mode="ProgressBarMode.Indeterminate" />
+        </LoadingTemplate>
+    </RadzenDataGrid>
+</div>

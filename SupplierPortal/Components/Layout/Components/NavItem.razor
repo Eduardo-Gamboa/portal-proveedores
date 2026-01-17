@@ -1,0 +1,48 @@
+﻿@namespace SupplierPortal.Components.Layout.Components
+@inject NavigationManager Navigation
+
+<li class="@GetClass() text-slate-200 p-4 cursor-pointer font-medium" @onclick="goTo">
+    <i class="@icon mr-2"></i>
+    <span>@ChildContent</span>
+</li>
+
+@code {
+    [Parameter] public RenderFragment? ChildContent { get; set; }
+    [Parameter] public string route { get; set; } = string.Empty;
+    [Parameter] public string icon { get; set; } = string.Empty;
+
+    private string currentUri = string.Empty;  // Guarda la URI actual para comparación
+
+    protected override void OnInitialized()
+    {
+        // Al inicializar, obtenemos la URI y nos suscribimos al evento de cambio de ubicación
+        currentUri = Navigation.Uri;
+        Navigation.LocationChanged += HandleLocationChanged;
+    }
+
+    private void HandleLocationChanged(object sender, LocationChangedEventArgs e)
+    {
+        // Actualiza la URI actual y fuerza la renderización del componente
+        currentUri = e.Location;
+        InvokeAsync(StateHasChanged);
+    }
+
+    private void goTo()
+    {
+        Navigation.NavigateTo(route);
+    }
+
+    private string GetClass()
+    {
+        var _class = Navigation.Uri.EndsWith(route, StringComparison.OrdinalIgnoreCase)
+               ? "bg-turistore-orange"
+           : "hover:bg-turistore-light-blue-focus";
+        return _class;
+    }
+
+    public void Dispose()
+    {
+        // No olvides desuscribirte del evento para evitar fugas de memoria
+        Navigation.LocationChanged -= HandleLocationChanged;
+    }
+}

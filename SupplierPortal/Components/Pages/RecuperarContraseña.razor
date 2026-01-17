@@ -1,0 +1,63 @@
+﻿@page "/restore-password/{UserId:int?}"
+@using SupplierPortal.Abstractions.Models
+@inject NavigationManager Navigation
+@layout LoginLayout
+@inject ILogger<RecuperarContraseña> Logger
+@inject IAccountService AccountService
+@inject HttpClient HttpClient
+
+<PageTitle>Recuperar Contraseña</PageTitle>
+
+
+<div class="container px-9">
+    @if (Requesting)
+    {
+        <h1 class="text-white text-4xl font-medium text-center mb-9">
+            Estableciendo Contraseña
+        </h1>
+        <div class="flex flex-col items-center justify-center">
+            <i class="fa-solid fa-circle-notch animate-spin text-white text-3xl"></i>
+        </div>
+    }
+    else
+    {
+        <h1 class="text-white text-4xl font-medium text-center mb-9">
+            @Title
+        </h1>
+        @if (SuccessMessage != string.Empty)
+        {
+            <p class="text-center text-white">@SuccessMessage</p>
+        }
+        else
+        {
+            @if (ErrorMessage != string.Empty)
+            {
+                <RadzenAlert AlertStyle="AlertStyle.Danger" AllowClose="true" Close="() => ErrorMessage = string.Empty" ShowIcon="false" Variant="Variant.Flat" Shade="Shade.Lighter">
+                    @ErrorMessage
+                </RadzenAlert>
+            }
+            @if (restorePasswordModel.ShowValidationMessage && restorePasswordModel.ErrorMessage is not null)
+            {
+                <RadzenAlert AlertStyle="AlertStyle.Danger" ShowIcon="false" Variant="Variant.Filled" AllowClose="false" Shade="Shade.Lighter">
+                    <ul>
+                        @foreach (string item in restorePasswordModel.ErrorMessage.Split("\n"))
+                        {
+                            <li>@item</li>
+                        }
+                    </ul>
+                </RadzenAlert>
+            }
+            <EditForm Model="restorePasswordModel" OnSubmit="OnRestore">
+                <div class="flex flex-col space-y-2">
+                    <RadzenText class="text-white" TagName="TagName.H3">Contraseña:</RadzenText>
+                    <RadzenPassword Placeholder="Contraseña" @bind-Value="restorePasswordModel.Password" />
+                    <RadzenText class="text-white" TagName="TagName.H3">Confirmar contraseña:</RadzenText>
+                    <RadzenPassword Placeholder="Contraseña" @bind-Value="restorePasswordModel.ConfirmPassword" />
+                    <RadzenButton Text="Reestablecer" ButtonType="ButtonType.Submit" class="rz-w-100" Disabled="!restorePasswordModel.IsValid">
+                    </RadzenButton>
+                </div>
+            </EditForm>
+        }
+    }
+</div>
+

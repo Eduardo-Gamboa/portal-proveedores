@@ -1,0 +1,41 @@
+﻿@inherits LayoutComponentBase
+@inject NavigationManager Navigation
+@inject IAccountService AccountService
+
+@using SupplierPortal.Components.Layout.Components
+@using Microsoft.AspNetCore.Components.Authorization
+
+@inject ILogger<BlockedSignedInLayout> Logger
+
+@attribute [Authorize]
+<div class="flex flex-row h-full">
+    <div class="flex flex-col w-full">
+        <div class="min-h-[80px] bg-white flex justify-between flex items-center pl-2">
+            <div class="flex">
+                <p class="text-4xl font-bold">Contraseña expirada</p>
+            </div>
+            <div class="h-full" id="profileMenuContainer" @onclick="ToggleProfileMenu">
+                <div class="flex flex-row items-center cursor-pointer hover:bg-gray-200 p-2 h-full">
+                    <div class="mr-4 flex flex-col text-right font-semibold cursor-pointer">
+                        <label class="cursor-pointer">@user?.Nombre</label>
+                        <label class="cursor-pointer">@user?.Usuario</label>
+                    </div>
+                    <div class="p-2">
+                        <i class="fa-solid fa-user text-4xl text-turistore-orange"></i>
+                    </div>
+                </div>
+                <div id="profileMenu" class="@GetProfileMenuVisibilityClass() bg-white border border-slate-200 absolute rounded-md min-w-[250px] z-40" style="top: 65px; right: 10px">
+                    <ProfileMenu OnLogout="OnLogout" user="user"></ProfileMenu>
+                </div>
+            </div>
+        </div>
+
+        <div class="p-4 max-h-full overflow-y-auto h-full">
+            @Body
+        </div>
+    </div>
+</div>
+
+@code {
+
+}

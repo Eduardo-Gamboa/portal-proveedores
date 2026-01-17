@@ -1,0 +1,20 @@
+﻿@page "/"
+@layout MainLayout
+@attribute [Authorize]
+
+
+<PageTitle>Inicio</PageTitle>
+<RadzenRow Gap="5" RowGap="5">
+    <RadzenColumn Size="12">
+        <SupplierPortal.Components.Layout.Components.NotificationsComponent></SupplierPortal.Components.Layout.Components.NotificationsComponent>
+    </RadzenColumn>
+</RadzenRow>
+@code{
+    [CascadingParameter]
+    public List<BreadcrumbItem> PageBreadcrumbs { get; set; }
+
+    protected override async Task OnInitializedAsync()
+    {
+        PageBreadcrumbs?.Clear();
+    }    
+}

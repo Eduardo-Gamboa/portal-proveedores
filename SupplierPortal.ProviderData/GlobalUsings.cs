@@ -1,0 +1,14 @@
+﻿global using Microsoft.Data.SqlClient;
+global using Microsoft.Extensions.Configuration;
+global using Microsoft.Extensions.DependencyInjection;
+global using SupplierPortal.ProviderData.ADONET;
+global using SupplierPortal.ProviderData.ADONET.Utilities;
+global using SupplierPortal.ProviderData.DataContext;
+global using SupplierPortal.ProviderData.Interfaces;
+global using System.Collections;
+global using System.Data;
+global using System.Dynamic;
+global using System.Reflection;
+global using System.Text;
+global using System.Xml;
+global using Switch = SupplierPortal.ProviderData.ADONET.Utilities.Switch;

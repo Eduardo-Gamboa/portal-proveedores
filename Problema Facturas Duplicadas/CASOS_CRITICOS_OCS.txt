@@ -1,0 +1,55 @@
+================================================================================
+CASOS CRÍTICOS - MÚLTIPLES DOCUMENTOS EN SAP
+================================================================================
+
+Total de UUIDs críticos: 2
+
+
+CASO #1:
+  UUID: 3
+  Total Duplicados: 7
+  Documentos SAP: 3 documentos distintos
+    > 2025-09-23 14:13:43.617000, 2025-09-17 13:21:57.720000, 2025-10-15 18:43:11.920000
+  Órdenes: Error parseando JSON - the JSON object must be str, bytes or bytearray, n
+  Diferencia Tiempo: 2442030.1 segundos
+  Primera Fecha: 2025-09-17 15:42:43.530000
+  Última Fecha: 2025-10-15 22:03:13.630000
+--------------------------------------------------------------------------------
+
+CASO #2:
+  UUID: 5
+  Total Duplicados: 15
+  Documentos SAP: 3 documentos distintos
+    > 2025-10-30 08:34:10.057000, 2025-10-07 17:17:33.917000, 2025-09-12 13:44:25.087000
+  Órdenes: Error parseando JSON - the JSON object must be str, bytes or bytearray, n
+  Diferencia Tiempo: 2414746.887 segundos
+  Primera Fecha: 2025-10-02 09:48:23.170000
+  Última Fecha: 2025-10-30 08:34:10.057000
+--------------------------------------------------------------------------------
+
+================================================================================
+RESUMEN DE ÓRDENES DE COMPRA AFECTADAS
+================================================================================
+
+Total OCs únicas afectadas: 0
+
+Listado de OCs:
+
+================================================================================
+ACCIONES REQUERIDAS
+================================================================================
+
+1. LIMPIEZA URGENTE EN SAP:
+   - 2 UUIDs tienen múltiples documentos en SAP
+   - Estimado: ~4 documentos duplicados a eliminar
+
+2. VERIFICACIÓN POR OC:
+   - 0 órdenes de compra únicas afectadas
+   - Verificar en SAP MIRO que cada OC tenga solo 1 documento de factura
+
+3. PRÓXIMOS PASOS:
+   - Contactar al responsable de SAP
+   - Preparar script de limpieza
+   - Validar documentos antes de eliminar
+   - Mantener solo el primer documento de cada UUID
+

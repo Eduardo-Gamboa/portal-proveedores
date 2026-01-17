@@ -1,0 +1,39 @@
+﻿@namespace SupplierPortal.Components.Pages.Components
+@using SupplierPortal.Abstractions.Models
+
+<div class="grid-cols-5 grid gap-2">
+    <div>
+        <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">No. Referencia:</RadzenText>
+        <RadzenTextBox @bind-Value="invoicesFilterModel.NoReference" Placeholder="Buscar por No. Referencia" Style="width: 100%" aria-label="No. Referencia" />
+    </div>
+    <div>
+        <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">UUID:</RadzenText>
+        <RadzenTextBox @bind-Value="invoicesFilterModel.Uuid" Placeholder="Buscar por UUID" Style="width: 100%" aria-label="UUID" />
+    </div>
+    <div>
+        <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">Tipo comprobante:</RadzenText>
+        <RadzenDropDown @bind-Value="invoicesFilterModel.DocumentType"
+                        AllowFiltering="true"
+                        AllowClear="true"
+                        FilterCaseSensitivity="FilterCaseSensitivity.CaseInsensitive" 
+                        Placeholder="Todos" TextProperty="@nameof(ItemCombo.Name)" ValueProperty="@nameof(ItemCombo.Value)" Data="InvoiceType" Style="width: 100%; max-width: 400px;" Name="TypeDropdown" />
+    </div>
+    <div>
+        <RadzenLabel Text="Fecha de emisión desde:" Component="StartDateValue" />
+        <RadzenDatePicker DateFormat="dd/MM/yyyy" Min="minFecha" Max="maxFecha" @bind-Value="invoicesFilterModel.StartDate" Name="StartDateValue" ShowCalendarWeek class="mt-[4px] block" />
+    </div>
+    <div>
+        <RadzenLabel Text="Fecha de emisión hasta:" Component="EndDateValue" />
+        <RadzenDatePicker DateFormat="dd/MM/yyyy" Min="GetMinEndDate()" Max="maxFecha" @bind-Value="invoicesFilterModel.EndDate" Name="EndDateValue" ShowCalendarWeek class="mt-[4px] block" />
+    </div>
+</div>
+<div class="flex flex-row justify-end gap-2">
+    <button class="border-turistore-dark-blue text-turistore-dark-blue rounded-md border bg-white px-4 py-2 hover:drop-shadow-md" @onclick="OnClearClick">
+        <i class="fa-solid fa-filter-circle-xmark mr-2"></i>
+        Limpiar Filtros
+    </button>
+    <button class="bg-turistore-dark-blue rounded-md px-4 py-2 text-white hover:drop-shadow-md" @onclick="OnSearch">
+        <i class="fa-solid fa-magnifying-glass mr-2"></i>
+        Buscar
+    </button>
+</div>

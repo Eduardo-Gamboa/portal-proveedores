@@ -1,0 +1,126 @@
+@using SupplierPortal.Email.Models
+@model RejectEmailTemplateModel
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rechazo de Productos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        .container {
+            margin: 20px auto;
+            padding: 20px;
+            width: 80%;
+            background-color: #ffffff;
+            border: 2px solid #00214A;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #00214A;
+        }
+
+        p {
+            font-size: 14px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+            border: 1px solid #007bff;
+        }
+
+        th {
+            background-color: #00214A;
+            color: white;
+        }
+
+        td {
+            background-color: #f2f4f7;
+        }
+
+        .header-table {
+            margin-bottom: 20px;
+        }
+
+            .header-table th, .header-table td {
+                border: none;
+            }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Grupo Turistore</h2>
+        <p><strong>Se notifica que el proveedor ha rechazado los siguientes productos de la Orden de Compra:</strong></p>
+        <p><strong>Motivo de rechazo:</strong> @Model.Motivo</p>
+
+        <table class="header-table">
+            <tr>
+                <th>Código Proveedor</th>
+                <td>@Model.Order.ProveedorId</td>
+            </tr>
+            <tr>
+                <th>RFC</th>
+                <td>@Model.Order.ProveedorRFC</td>
+            </tr>
+            <tr>
+                <th>Razón Social</th>
+                <td>@Model.Order.ProveedorRazonSocial</td>
+            </tr>
+            <tr>
+                <th>Folio OC</th>
+                <td>@Model.Order.NoOrden</td>
+            </tr>            
+            <tr>
+                <th>Sucursal</th>
+                <td>@Model.Order.Sucursal - @Model.Order.SucursalDescripcion</td>
+            </tr>
+            <tr>
+                <th>Fecha</th>
+                <td>@Model.Date.ToString("dd/MM/yyyy")</td>
+            </tr>
+        </table>
+
+        <h3>Artículos Rechazados</h3>
+        <table>
+            <thead>
+                <tr>                    
+                    <th>Posición</th>
+                    <th>SKU</th>
+                    <th>Descripción</th>
+                    <th>Cantidad OC</th>
+                    <th>Precio Unitario</th>
+                    <th>Unidad</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model.Details.OrderBy(x => int.TryParse(x.DocumentoId, out var noPartida) ? noPartida : int.MaxValue).ToList())
+                {
+                    <tr>                        
+                        <td>@item.DocumentoId</td>
+                        <td>@item.SKU</td>
+                        <td>@item.Descripcion</td>
+                        <td>@item.Cantidad.ToString("F3")</td>
+                        <td>@item.PrecioUnitario.ToString("F2")</td>
+                        <td>@item.Unidad</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

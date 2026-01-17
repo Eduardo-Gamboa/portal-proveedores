@@ -1,0 +1,17 @@
+﻿@inherits LayoutComponentBase
+@inject AuthenticationStateProvider AuthenticationStateProvider
+@inject NavigationManager Navigation
+
+<div class="h-full p-4 flex items-center">
+    <div class="container mx-auto max-w-[1150px] min-h-[500px] h-2/3 shadow-md shadow-black">
+        <div class="grid grid-cols-1 md:grid-cols-2 h-full">
+            <div class="bg-turistore-dark-blue flex items-center justify-center">
+                <img class="w-[200px] md:w-[350px]" src="/image/logos-turistore-blanco.svg" alt="logotipo"/>
+            </div>
+            <div class="bg-turistore-light-blue flex flex-col items-center justify-center">
+                @Body
+                <label class="text-gray-400">@version</label>
+            </div>
+        </div>
+    </div>
+</div>

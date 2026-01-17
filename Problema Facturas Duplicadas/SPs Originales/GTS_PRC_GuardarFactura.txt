@@ -1,0 +1,37 @@
+USE [PBAQATS]
+GO
+/****** Object:  StoredProcedure [dbo].[GTS_PRC_GuardarFactura]    Script Date: 29/10/2025 03:00:35 p. m. ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- =============================================
+-- Author:		Ivan Chaman
+-- Create date: 2024/11/27
+-- Description:	Guarda los objetos de comparacion de la factura
+-- =============================================
+ALTER   PROCEDURE [dbo].[GTS_PRC_GuardarFactura] (
+	@UUID nvarchar(50),
+	@RutaXml  nvarchar(1000),
+	@RutaPdf nvarchar(1000),
+	@NoOrdenes nvarchar(max),
+	@JsonComparacion nvarchar(max),
+	@JsonComprobante nvarchar(max),
+	@DocumentoIdSAP nvarchar(100)
+)	
+AS
+BEGIN
+	
+	INSERT INTO [dbo].[gts_pp_Facturas]([Uuid],[RutaXml],[RutaPdf],[JsonNoOrdenes],[JsonComparacion],[JsonComprobante],[FechaCompracion],[DocumentoIdSAP])
+	VALUES
+		(@UUID,
+		@RutaXml,
+		@RutaPdf, 
+		@NoOrdenes,
+		@JsonComparacion, 
+		@JsonComprobante, 
+		getdate(), 
+		@DocumentoIdSAP);
+
+	select 1 Result, '' Message, @@IDENTITY FacturaId;
+END

@@ -1,0 +1,24 @@
+﻿<div class="grid grid-cols-3 gap-2">
+    <div>
+        <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">Código SAP:</RadzenText>
+         <RadzenDropDown TextProperty="@nameof(ItemCombo.Name)" ValueProperty="@nameof(ItemCombo.Value)" Data=@SapCodes @bind-Value="@userImportFilterModel.Code" />        
+    </div>
+    <div>
+        <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">Usuario:</RadzenText>
+        <RadzenTextBox @bind-Value="userImportFilterModel.User" Placeholder="Buscar por usuario" Style="width: 100%" aria-label="Usuario" />
+    </div>
+    <div>
+        <RadzenText TextStyle="TextStyle.Subtitle2" TagName="TagName.H3">Nombre:</RadzenText>
+        <RadzenTextBox @bind-Value="userImportFilterModel.Name" Placeholder="Buscar por nombre" Style="width: 100%" aria-label="Nombre" />
+    </div>
+</div>
+<div class="flex flex-row gap-2 justify-end">
+    <button class="border border-turistore-dark-blue bg-white py-2 px-4 text-turistore-dark-blue rounded-md hover:drop-shadow-md" @onclick="OnClear">
+        <i class="fa-solid fa-filter-circle-xmark mr-2"></i>
+        Limpiar Filtros
+    </button>
+    <button class="bg-turistore-dark-blue py-2 px-4 text-white rounded-md hover:drop-shadow-md" @onclick="OnSearch">
+        <i class="fa-solid fa-magnifying-glass mr-2"></i>
+        Buscar
+    </button>
+</div>

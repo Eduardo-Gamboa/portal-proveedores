@@ -1,0 +1,11 @@
+﻿global using Microsoft.AspNetCore.Http;
+global using Microsoft.Extensions.DependencyInjection;
+global using SupplierPortal.Abstractions.Interfaces;
+global using SupplierPortal.Abstractions.Models;
+global using SupplierPortal.BlobStorages.Interfaces;
+global using SupplierPortal.Core.Repository;
+global using SupplierPortal.Core.Services;
+global using SupplierPortal.HttpSap.Interfaces;
+global using SupplierPortal.ProviderData.DataContext;
+global using SupplierPortal.ProviderData.Interfaces;
+global using SupplierPortal.ProviderData.ObjectDataBase;

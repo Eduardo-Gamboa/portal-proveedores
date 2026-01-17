@@ -1,0 +1,3989 @@
+================================================================================
+ANÁLISIS DE CASOS CRÍTICOS - MÚLTIPLES DOCUMENTOS EN SAP
+================================================================================
+
+Total de UUIDs en el archivo: 267
+UUIDs con MÚLTIPLES documentos en SAP: 264
+Porcentaje de casos críticos: 98.88%
+
+================================================================================
+CASOS CRÍTICOS IDENTIFICADOS
+================================================================================
+
+================================================================================
+CASO #1
+================================================================================
+UUID: 0057556f-ac9e-4a24-be47-df1579510d00
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , 5105609893
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_C_12038.xml
+
+ÓRDENES DE COMPRA: 4500014180, 4500014180, 4500014180, 4500014180, 4500014180, 4500014180, 4500014180
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #2
+================================================================================
+UUID: 02868833-3D66-4DF2-AD0C-17229C5F339F
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105603607
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075764723.xml
+
+ÓRDENES DE COMPRA: 4500008173, 4500008173, 4500008173, 4500008173, 4500008173, 4500008173, 4500008173, 4500008173, 4500008173, 4500008173, 4500008173, 4500008173, 4500008173, 4500008173, 4500008173, 4500008173
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #3
+================================================================================
+UUID: 03e82163-a84b-4b40-b78f-fed61c8def73
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602797
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_CNCF_2025080119.xml
+
+ÓRDENES DE COMPRA: 4500006502, 4500006502
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #4
+================================================================================
+UUID: 042c1b30-8da4-4262-8065-ab991391dfd3
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , 5105609388
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FE_03597569.xml
+
+ÓRDENES DE COMPRA: 4500013030, 4500013030, 4500013030, 4500013030, 4500013030, 4500013030, 4500013030, 4500013030, 4500013030, 4500013030, 4500013030
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #5
+================================================================================
+UUID: 04EFF92F-E74F-4C5D-B479-6AC4F37D466A
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105603764
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075634364.xml
+
+ÓRDENES DE COMPRA: 4500006856, 4500006856, 4500006856, 4500006856, 4500006856, 4500006856, 4500006856, 4500006856, 4500006856, 4500006856, 4500006856, 4500006856, 4500006856, 4500006856, 4500006856, 4500006856, 4500006856
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #6
+================================================================================
+UUID: 05B35439-3258-430F-9206-9CC8E1167265
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601423
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_A_12459.xml
+
+ÓRDENES DE COMPRA: 4500001035
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #7
+================================================================================
+UUID: 087E278F-3165-43AD-B570-CE9F34971809
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105609647
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076786798.xml
+
+ÓRDENES DE COMPRA: 4500015266, 4500015266, 4500015266, 4500015266, 4500015266, 4500015266, 4500015266, 4500015266, 4500015266, 4500015266
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #8
+================================================================================
+UUID: 08E5FEFF-AD5E-4B55-892F-920F790BD457
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105613392, , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_A_1596.xml
+
+ÓRDENES DE COMPRA: 4500001321, 4500001321, 4500020330
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #9
+================================================================================
+UUID: 0aea1f95-d58d-4086-9988-ad899c9fda57
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105614233, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__629.xml
+
+ÓRDENES DE COMPRA: 4500001505, 4500001505, 4500001505
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #10
+================================================================================
+UUID: 0B452BDF-2755-4AE0-90AC-A82B172FDA72
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105615958, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_MCDBH_434120.xml
+
+ÓRDENES DE COMPRA: 4500015514, 4500015514, 4500015514, 4500015514, 4500015514, 4500015514, 4500015514, 4500015514, 4500015514, 4500015514
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #11
+================================================================================
+UUID: 0B466E55-6BFC-4899-82C9-B00ADC1EC0AC
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105610864, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00113331.xml
+
+ÓRDENES DE COMPRA: 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008, 4500010008
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #12
+================================================================================
+UUID: 0C131BDA-64E9-443A-A804-764BE9436B66
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105602814, , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_C_11873.xml
+
+ÓRDENES DE COMPRA: 4500005603, 4500005603, 4500005603, 4500005603, 4500005603, 4500005603, 4500005603, 4500005603, 4500005603, 4500005603
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #13
+================================================================================
+UUID: 0d4f0514-4b23-4c16-b899-079a5273f94f
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105614234, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__642.xml
+
+ÓRDENES DE COMPRA: 4500014838
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #14
+================================================================================
+UUID: 0EC73153-1E1D-4826-A921-EC620CF128CB
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105604903, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075222919.xml
+
+ÓRDENES DE COMPRA: 4500004009, 4500004009, 4500004009, 4500004009, 4500004009, 4500004009, 4500004009, 4500004009, 4500004009, 4500004009, 4500004009, 4500004009, 4500004009, 4500004009, 4500004009, 4500004009, 4500004009, 4500004009
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #15
+================================================================================
+UUID: 0FDAA407-9F2F-4C7C-8115-3691CC9A3EB5
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601384
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__25990.xml
+
+ÓRDENES DE COMPRA: 4500000097
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #16
+================================================================================
+UUID: 104E8416-230F-46F1-B36A-27023D2A5F67
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , 5105610081
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075620174.xml
+
+ÓRDENES DE COMPRA: 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864, 4500006864
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #17
+================================================================================
+UUID: 113B4DDA-4BF4-410F-8594-3B1E5DA12023
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105609895
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00113576.xml
+
+ÓRDENES DE COMPRA: 4500011415, 4500011415, 4500011415, 4500011415, 4500011415
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #18
+================================================================================
+UUID: 11BA72C3-0CD8-4A3D-A0B7-61D1E1D601E0
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105603580
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075761798.xml
+
+ÓRDENES DE COMPRA: 4500008066, 4500008066, 4500008066, 4500008066, 4500008066, 4500008066, 4500008066, 4500008066, 4500008066, 4500008066, 4500008066, 4500008066, 4500008066, 4500008066, 4500008066, 4500008066, 4500008066, 4500008066, 4500008066, 4500008066, 4500008066, 4500008066
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #19
+================================================================================
+UUID: 122E66DB-F4BF-450B-9A91-AAB7D655C887
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , , , , , , , , , , , 5105603331
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_C_11866.xml
+
+ÓRDENES DE COMPRA: 4500005467, 4500005467, 4500005467, 4500005467, 4500005467, 4500005467, 4500005467, 4500005467, 4500005467, 4500005467, 4500005467, 4500005467, 4500005467, 4500005467, 4500005467, 4500005467, 4500005467, 4500005467, 4500005467, 4500005467, 4500005467
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #20
+================================================================================
+UUID: 13858835-f92a-4d5f-addb-d4b876311b93
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105609344, , , , , , , , , , , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FE_03517854.xml
+
+ÓRDENES DE COMPRA: 4500012011, 4500012011, 4500012011, 4500012011, 4500012011, 4500012011, 4500012011, 4500012011, 4500012011, 4500012011, 4500012011, 4500012011, 4500012011, 4500012011, 4500012011, 4500012011, 4500012011, 4500012011, 4500012011, 4500012011, 4500012011, 4500012011
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #21
+================================================================================
+UUID: 138F0BB1-1AA3-4E09-8A3E-94D003F42160
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105615930
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_5021000_11787.xml
+
+ÓRDENES DE COMPRA: 4500023096, 4500023096, 4500023096, 4500023096, 4500023096, 4500023096, 4500023096, 4500023096
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #22
+================================================================================
+UUID: 13B10355-D6DC-41D3-8CAC-9AB27D35E61C
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , 5105611751
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00113554.xml
+
+ÓRDENES DE COMPRA: 4500010631, 4500010631, 4500010631, 4500010631, 4500010631, 4500010631
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #23
+================================================================================
+UUID: 1585EE2F-440D-4634-B0B3-AA3D160AFBDC
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602195
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075468801.xml
+
+ÓRDENES DE COMPRA: 4500005536, 4500005536, 4500005536, 4500005536, 4500005536, 4500005536, 4500005536, 4500005536, 4500005536, 4500005536, 4500005536, 4500005536, 4500005536, 4500005536, 4500005536, 4500005536, 4500005536, 4500005536, 4500005536
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #24
+================================================================================
+UUID: 179EF102-5432-405F-B8FF-4EA705E2BDCF
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105615952
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_AKUBI_379680.xml
+
+ÓRDENES DE COMPRA: 4500003790
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #25
+================================================================================
+UUID: 17AD0486-40B2-4639-BF40-5C5F82DCA201
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105616358, , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_C_11744.xml
+
+ÓRDENES DE COMPRA: 4500015519, 4500015519, 4500015519, 4500015519, 4500015519, 4500015519, 4500015519, 4500015519, 4500015519, 4500015519, 4500015519, 4500015519, 4500015519, 4500015519, 4500015519, 4500015519, 4500015519, 4500015519
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #26
+================================================================================
+UUID: 18A6968F-C22B-40FA-97FA-0D6D2D8B81A1
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , , , 5105616933
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_F_00031466.xml
+
+ÓRDENES DE COMPRA: 4500018231, 4500018231, 4500018231, 4500018231, 4500018231, 4500018231, 4500018231, 4500018231, 4500018231, 4500018231, 4500018231, 4500018231, 4500018231, 4500018231, 4500018231, 4500018231, 4500018231, 4500018231, 4500018231, 4500018231
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #27
+================================================================================
+UUID: 191D5741-DBBA-834B-826C-337DBEDA278B
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105608850, , , , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_B_2338.xml
+
+ÓRDENES DE COMPRA: 4500000416, 4500000416, 4500000416, 4500000416, 4500000416, 4500000416, 4500000416
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #28
+================================================================================
+UUID: 19a7c0ba-cf4a-4f10-b6fe-23503b3b2ef5
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105601143, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_CNCF_2025080091.xml
+
+ÓRDENES DE COMPRA: 4500005723, 4500005723, 4500005723, 4500005723
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #29
+================================================================================
+UUID: 1B46ABA1-BF34-4E34-8758-1A55B605D296
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , , , , 5105605202
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075291392.xml
+
+ÓRDENES DE COMPRA: 4500004159, 4500004159, 4500004159, 4500004159, 4500004159, 4500004159, 4500004159, 4500004159, 4500004159, 4500004159, 4500004159, 4500004159, 4500004159, 4500004159, 4500004159, 4500004159, 4500004159, 4500004159, 4500004159
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #30
+================================================================================
+UUID: 1BDBECBF-EB5F-4365-A8C2-0F65CA94D8A3
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601982
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__1760.xml
+
+ÓRDENES DE COMPRA: 4500002349, 4500002349, 4500002349, 4500002349, 4500002349, 4500002349, 4500002349, 4500002349, 4500002349, 4500002349, 4500002349, 4500002349, 4500002349, 4500002349, 4500002349
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #31
+================================================================================
+UUID: 1EA94DDE-01D4-4B3E-A5EF-37CC237E5933
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105603592
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_UALR-_12284.xml
+
+ÓRDENES DE COMPRA: 4500001000, 4500001000, 4500001000
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #32
+================================================================================
+UUID: 1f16739e-cc7d-4774-85a9-5f725ae31b98
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105614357, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__653.xml
+
+ÓRDENES DE COMPRA: 4500011480, 4500011480, 4500011480, 4500011480, 4500011480
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #33
+================================================================================
+UUID: 1F6C24D5-0C1D-40E4-A055-2C81FE6671EE
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105610088
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075684438.xml
+
+ÓRDENES DE COMPRA: 4500008249, 4500008249, 4500008249, 4500008249, 4500008249, 4500008249, 4500008249, 4500008249, 4500008249, 4500008249, 4500008249, 4500008249, 4500008249, 4500008249, 4500008249, 4500008249, 4500008249, 4500008249, 4500008249, 4500008249
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #34
+================================================================================
+UUID: 1FE3F43C-6067-4CCF-8BDE-140BF212F029
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105603939
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_I_2610.xml
+
+ÓRDENES DE COMPRA: 4500000767, 4500000767, 4500000767, 4500000767, 4500000767, 4500000767, 4500000767, 4500000767, 4500000767, 4500000767, 4500000767, 4500000767, 4500000767, 4500000767, 4500000767, 4500000767, 4500000767, 4500000767, 4500000767, 4500000767, 4500000767, 4500000767
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #35
+================================================================================
+UUID: 221D6955-E5E5-F54D-95CA-B7A30DB7E489
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105610744, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_A_2489.xml
+
+ÓRDENES DE COMPRA: 4500009838, 4500009838, 4500009838, 4500009838, 4500009838, 4500009838, 4500009838, 4500009838
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #36
+================================================================================
+UUID: 22bf8aed-3129-4185-bfeb-f9498b57d78c
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , 5105615317
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__651.xml
+
+ÓRDENES DE COMPRA: 4500004084, 4500004084, 4500004084, 4500004084, 4500004084, 4500004084
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #37
+================================================================================
+UUID: 22DE2A3F-2ACA-49D1-8F41-2AF373A18A03
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105611752, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00113600.xml
+
+ÓRDENES DE COMPRA: 4500006116, 4500006116, 4500006116, 4500006116, 4500006116, 4500006116, 4500006116, 4500006116, 4500006116, 4500006116, 4500006116, 4500006116, 4500006116, 4500006116, 4500006116, 4500006116, 4500006116, 4500006116, 4500006116, 4500006116, 4500006116, 4500006116
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #38
+================================================================================
+UUID: 22E1A8CF-6302-4CAD-94C7-A6B9E9A52FF9
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601145
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__25966.xml
+
+ÓRDENES DE COMPRA: 4500000796
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #39
+================================================================================
+UUID: 240F3F83-37CD-4556-8826-B7B6478B795D
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105612333
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FM_2446.xml
+
+ÓRDENES DE COMPRA: 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105, 4500008105
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #40
+================================================================================
+UUID: 24666960-AE2A-45CE-9DA0-6D7AC155CACC
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , 5105602890
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_MATRIZ_4321.xml
+
+ÓRDENES DE COMPRA: 4500005958, 4500005958, 4500005958
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #41
+================================================================================
+UUID: 24784E77-6224-4712-934A-7047E6A177DC
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105612008, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076380031.xml
+
+ÓRDENES DE COMPRA: 4500011794, 4500011794, 4500011794, 4500011794, 4500011794, 4500011794, 4500011794, 4500011794, 4500011794, 4500011794, 4500011794, 4500011794, 4500011794, 4500011794, 4500011794
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #42
+================================================================================
+UUID: 24B4D404-FB34-4358-8D48-B87593F31FB0
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105603506
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075716562.xml
+
+ÓRDENES DE COMPRA: 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485, 4500007485
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #43
+================================================================================
+UUID: 25e7689c-11f0-459a-b245-59e045b73cbd
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , , , , 5105607471
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FE_03588614.xml
+
+ÓRDENES DE COMPRA: 4500012756, 4500012756, 4500012756, 4500012756, 4500012756, 4500012756, 4500012756, 4500012756, 4500012756, 4500012756, 4500012756, 4500012756, 4500012756, 4500012756, 4500012756, 4500012756, 4500012756, 4500012756
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #44
+================================================================================
+UUID: 290638d7-f1aa-4f7b-8ae5-76448ae22176
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601008
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__5164.xml
+
+ÓRDENES DE COMPRA: 4500001120, 4500001120, 4500001120, 4500001120, 4500001120, 4500001120, 4500001120, 4500001120
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #45
+================================================================================
+UUID: 2A7E9FE3-BB43-4EFA-91E9-4F961AAE7B8F
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602330
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075306963.xml
+
+ÓRDENES DE COMPRA: 4500005168, 4500005168, 4500005168, 4500005168, 4500005168, 4500005168, 4500005168, 4500005168, 4500005168, 4500005168, 4500005168, 4500005168, 4500005168, 4500005168, 4500005168, 4500005168, 4500005168, 4500005168, 4500005168, 4500005168
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #46
+================================================================================
+UUID: 2B90CA34-3023-4224-9D5B-3B0A6927C1AD
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105611978
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076214550.xml
+
+ÓRDENES DE COMPRA: 4500011061, 4500011061, 4500011061, 4500011061, 4500011061, 4500011061, 4500011061, 4500011061, 4500011061, 4500011061
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #47
+================================================================================
+UUID: 2D9DB0DC-F9B4-4767-A207-26465FC6D115
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105600624
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_CFDI_41889.xml
+
+ÓRDENES DE COMPRA: 4500000189, 4500000189, 4500000189, 4500000189, 4500000189, 4500000189, 4500000189, 4500000189, 4500000189, 4500000189, 4500000189, 4500000189, 4500000189, 4500000189, 4500000189, 4500000189, 4500000189, 4500000189, 4500000189, 4500000189, 4500000189
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #48
+================================================================================
+UUID: 2dc5cc30-ddc1-41e2-b59b-ae370cf3b6f8
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105608729, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__8.xml
+
+ÓRDENES DE COMPRA: 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #49
+================================================================================
+UUID: 2F5FE0FE-BBC5-5A4B-8BF7-F2D09517AD6A
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601956
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__683.xml
+
+ÓRDENES DE COMPRA: 4500004618, 4500004618, 4500004618, 4500004618, 4500004618
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #50
+================================================================================
+UUID: 32A0C72F-2763-41DE-AB53-49518D57D43A
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105608289, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_TOTO_4619.xml
+
+ÓRDENES DE COMPRA: 4500006165
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #51
+================================================================================
+UUID: 33D0DEEE-4B1E-0B49-AA6C-FB37CFD7C3A0
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105603388
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_B_2320.xml
+
+ÓRDENES DE COMPRA: 4500001074, 4500001074, 4500001074, 4500001074, 4500001074, 4500001074, 4500001074, 4500001074, 4500001074, 4500001074, 4500001074, 4500001074, 4500001074, 4500001074, 4500001074
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #52
+================================================================================
+UUID: 348A68B3-C2F1-4617-B041-D54075DB92BC
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105603791
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075967661.xml
+
+ÓRDENES DE COMPRA: 4500009541, 4500009541, 4500009541, 4500009541
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #53
+================================================================================
+UUID: 35A88370-B5FA-4F0D-8608-A7136336FA95
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105602454, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__4147.xml
+
+ÓRDENES DE COMPRA: 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #54
+================================================================================
+UUID: 361A633A-45E8-4E57-AEFA-5FE833EED668
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105613677, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FM_3993.xml
+
+ÓRDENES DE COMPRA: 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016, 4500019016
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #55
+================================================================================
+UUID: 37DA1ACE-6685-4ED8-9BD0-E021B3BFD1CB
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105612010
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076387101.xml
+
+ÓRDENES DE COMPRA: 4500012119, 4500012119, 4500012119, 4500012119, 4500012119, 4500012119, 4500012119, 4500012119
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #56
+================================================================================
+UUID: 39435d7a-afcc-4098-8253-118e96366028
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602688
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_B_7407.xml
+
+ÓRDENES DE COMPRA: 4500005455, 4500005455, 4500005455, 4500005455, 4500005455, 4500005455, 4500005455, 4500005455, 4500005455, 4500005455, 4500005455, 4500005455, 4500005455, 4500005455
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #57
+================================================================================
+UUID: 3C5EDA8F-6E6B-4C7E-B340-52E82FEAFC79
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105610892, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_PDC_5009.xml
+
+ÓRDENES DE COMPRA: 4500014443, 4500014443, 4500014443, 4500014443, 4500014443, 4500014443, 4500014443, 4500014443, 4500014443, 4500014443, 4500014443, 4500014443, 4500014443, 4500014443, 4500014443
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #58
+================================================================================
+UUID: 3CDBA997-DB41-4761-B198-50AEA65D0886
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105602012
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00112763.xml
+
+ÓRDENES DE COMPRA: 4500005559, 4500005559, 4500005559, 4500005559, 4500005559, 4500005559
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #59
+================================================================================
+UUID: 3D5922B0-68DC-4C56-91C8-F6DED4440262
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105611934, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076013341.xml
+
+ÓRDENES DE COMPRA: 4500009392, 4500009392
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #60
+================================================================================
+UUID: 3DFA2373-B0E4-4F89-8F60-CFAE1F9891AF
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105612000
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076353799.xml
+
+ÓRDENES DE COMPRA: 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731, 4500011731
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #61
+================================================================================
+UUID: 3E879365-4DB7-4501-AEFE-A8FC402AFF0B
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105616566, , , , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_271025_2025134.xml
+
+ÓRDENES DE COMPRA: 4500007228, 4500007228, 4500007228
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #62
+================================================================================
+UUID: 41AD6BE9-D9DB-429E-ACBD-B1D4F87D8068
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , 5105602766, , , , , , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FCB_2152.xml
+
+ÓRDENES DE COMPRA: 4500007576, 4500007576, 4500007576
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #63
+================================================================================
+UUID: 42734E47-6C3A-46EE-A4F6-FD7444FCC526
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , 5105602792
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00112758.xml
+
+ÓRDENES DE COMPRA: 4500003867, 4500003867, 4500003867, 4500003867, 4500003867, 4500003867, 4500003867, 4500003867
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #64
+================================================================================
+UUID: 431EDE80-0D58-4ED7-B528-9125A53927CA
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105612417
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075476353.xml
+
+ÓRDENES DE COMPRA: 4500008905, 4500008905, 4500008905, 4500008905, 4500008905, 4500008905, 4500008905, 4500008905, 4500008905, 4500008905, 4500008905, 4500008905
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #65
+================================================================================
+UUID: 440C5865-2F00-4FC7-9A5A-630738E62275
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601662
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075214717.xml
+
+ÓRDENES DE COMPRA: 4500003830, 4500003830, 4500003830, 4500003830, 4500003830, 4500003830, 4500003830, 4500003830, 4500003830, 4500003830, 4500003830, 4500003830, 4500003830, 4500003830, 4500003830, 4500003830, 4500003830, 4500003830, 4500003830, 4500003830, 4500003830, 4500003830
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #66
+================================================================================
+UUID: 44A5F26F-EA19-4F28-B489-24E9CE96088D
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105614368, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FM_4251.xml
+
+ÓRDENES DE COMPRA: 4500008174, 4500008174, 4500008174, 4500008174, 4500008174, 4500008174, 4500008174, 4500008174, 4500008174, 4500008174, 4500008174, 4500008174, 4500008174, 4500008174, 4500008174, 4500008174, 4500008174, 4500008174, 4500008174, 4500008174
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #67
+================================================================================
+UUID: 461EB55A-08C3-4944-9B9B-1D5EA164705B
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105612005, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076354674.xml
+
+ÓRDENES DE COMPRA: 4500011753, 4500011753, 4500011753, 4500011753, 4500011753, 4500011753, 4500011753, 4500011753, 4500011753, 4500011753, 4500011753, 4500011753, 4500011753, 4500011753, 4500011753, 4500011753, 4500011753, 4500011753, 4500011753, 4500011753, 4500011753
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #68
+================================================================================
+UUID: 464C3B11-01EE-4084-8422-9797F757EEA4
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105611998
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076275983.xml
+
+ÓRDENES DE COMPRA: 4500011305, 4500011305, 4500011305, 4500011305, 4500011305
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #69
+================================================================================
+UUID: 46DE4C7C-CA93-4020-B10F-6DF23733A663
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105609648, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__4824.xml
+
+ÓRDENES DE COMPRA: 4500010807, 4500010807, 4500010807, 4500010807, 4500010807, 4500010807, 4500010807, 4500010807, 4500010807, 4500010807, 4500010807, 4500010807, 4500010807, 4500010807, 4500010807, 4500010807, 4500010807, 4500010807, 4500010807
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #70
+================================================================================
+UUID: 47561106-45F0-4D3B-9D5B-BB21479FF2F2
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105607059
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_ZC04_204000820.xml
+
+ÓRDENES DE COMPRA: 4500011484
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #71
+================================================================================
+UUID: 47DEFEED-7926-11F0-8E13-A97E9A4F6524
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602019
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_DFC2 PEN_3531044.xml
+
+ÓRDENES DE COMPRA: 4500003098, 4500003098, 4500003098, 4500003098, 4500003098, 4500003098, 4500003098, 4500003098, 4500003098, 4500003098
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #72
+================================================================================
+UUID: 48C37C99-20BB-46DA-A99C-E0D12C59352F
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105609724, , , , , , , , , , , , , , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_UALR-_12292.xml
+
+ÓRDENES DE COMPRA: 4500014529, 4500014529, 4500014529
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #73
+================================================================================
+UUID: 49844D5D-E054-E54E-9C88-ACC3BDFB90D2
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105615745, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_A_2516.xml
+
+ÓRDENES DE COMPRA: 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688, 4500001688
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #74
+================================================================================
+UUID: 4E5A2353-C40D-4F15-B861-FED1E51EB1BE
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105610139, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075796068.xml
+
+ÓRDENES DE COMPRA: 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992, 4500007992
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #75
+================================================================================
+UUID: 4E85AE4C-511C-4DE8-AD2B-90AF3C3022A1
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105611935
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076013603.xml
+
+ÓRDENES DE COMPRA: 4500009929, 4500009929, 4500009929, 4500009929
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #76
+================================================================================
+UUID: 4EE2606E-F537-455D-8E38-3FB4DA972D52
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601010
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00112569.xml
+
+ÓRDENES DE COMPRA: 4500003019, 4500003019, 4500003019, 4500003019, 4500003019, 4500003019, 4500003019, 4500003019, 4500003019, 4500003019, 4500003019, 4500003019, 4500003019, 4500003019, 4500003019
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #77
+================================================================================
+UUID: 4FBA8571-E39F-4B85-B181-BCE67E716CBB
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105603558
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075620159.xml
+
+ÓRDENES DE COMPRA: 4500006854, 4500006854, 4500006854, 4500006854, 4500006854, 4500006854, 4500006854, 4500006854, 4500006854, 4500006854, 4500006854, 4500006854, 4500006854, 4500006854, 4500006854, 4500006854, 4500006854, 4500006854, 4500006854, 4500006854
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #78
+================================================================================
+UUID: 5097D005-87D5-45FA-8067-FE5E2AD7EA3E
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105612377, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FM_2612.xml
+
+ÓRDENES DE COMPRA: 4500009642, 4500009642, 4500009642, 4500009642, 4500009642, 4500009642, 4500009642, 4500009642, 4500009642, 4500009642, 4500009642, 4500009642, 4500009642, 4500009642, 4500009642, 4500009642, 4500009642, 4500009642, 4500009642
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #79
+================================================================================
+UUID: 5138EB53-6950-4DB2-85C4-94841FE0620C
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105610073
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075551629.xml
+
+ÓRDENES DE COMPRA: 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766, 4500006766
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #80
+================================================================================
+UUID: 554DF28A-C6E8-403A-A19E-609437B134D2
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105610027, , , , , , , , , , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075098589.xml
+
+ÓRDENES DE COMPRA: 4500003399, 4500003399, 4500003399, 4500003399, 4500003399, 4500003399, 4500003399, 4500003399, 4500003399, 4500003399, 4500003399, 4500003399, 4500003399, 4500003399, 4500003399, 4500003399, 4500003399
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #81
+================================================================================
+UUID: 55DB07FB-EE79-4F4A-9FA9-9C923800C1CF
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105605226
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075312486.xml
+
+ÓRDENES DE COMPRA: 4500004545, 4500004545, 4500004545, 4500004545
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #82
+================================================================================
+UUID: 55E67898-7833-4BC4-A2D2-658639C89F56
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , 5105609999
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_C_19541.xml
+
+ÓRDENES DE COMPRA: 4500001205, 4500001205, 4500001205, 4500001205
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #83
+================================================================================
+UUID: 564F3C49-9D5C-48C9-A094-E59F8881EA0E
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105610093, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075762251.xml
+
+ÓRDENES DE COMPRA: 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149, 4500008149
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #84
+================================================================================
+UUID: 584137A9-FE2C-4566-A649-0C97C8E376CD
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601006
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00112568.xml
+
+ÓRDENES DE COMPRA: 4500003220, 4500003220, 4500003220, 4500003220, 4500003220, 4500003220, 4500003220, 4500003220
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #85
+================================================================================
+UUID: 5871436c-4e20-4934-a50d-f6de80b6f2d6
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601111
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_B_7406.xml
+
+ÓRDENES DE COMPRA: 4500003095, 4500003095, 4500003095, 4500003095, 4500003095, 4500003095, 4500003095, 4500003095, 4500003095, 4500003095, 4500003095
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #86
+================================================================================
+UUID: 59C1A524-D82B-4D72-9817-21C87CFD9C93
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602167
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075467114.xml
+
+ÓRDENES DE COMPRA: 4500005917, 4500005917, 4500005917, 4500005917, 4500005917, 4500005917, 4500005917, 4500005917, 4500005917, 4500005917, 4500005917, 4500005917
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #87
+================================================================================
+UUID: 5a173053-51b2-43d3-ae88-f173a835ed5a
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105609929, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_PVF_2025090076.xml
+
+ÓRDENES DE COMPRA: 4500010793, 4500010793, 4500010793, 4500010793
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #88
+================================================================================
+UUID: 5A2612AA-71F4-415D-A318-BBDC9BD8B8C7
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602373
+Archivo XML: /RepositorioCFDI\SCD130709RR0\2025\8\SCD130709RR0_A_21968.xml
+
+ÓRDENES DE COMPRA: 4500007517, 4500007517, 4500007517, 4500007517
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #89
+================================================================================
+UUID: 5A2B8AD7-F7DC-4414-8F63-13D6B59EE8E8
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105603505, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075578663.xml
+
+ÓRDENES DE COMPRA: 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504, 4500006504
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #90
+================================================================================
+UUID: 5AAD9229-28C0-4E6B-A1E3-1BA7830F76E5
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601824, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__26014.xml
+
+ÓRDENES DE COMPRA: 4500000692
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #91
+================================================================================
+UUID: 5AB72D99-DD1F-42BE-B0CA-DFF9502951DD
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105609785
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076785321.xml
+
+ÓRDENES DE COMPRA: 4500015182, 4500015182, 4500015182, 4500015182, 4500015182, 4500015182, 4500015182, 4500015182, 4500015182
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #92
+================================================================================
+UUID: 5BDD06A2-EE45-4323-AE5F-E0C6E445C00D
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105601092
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075317967.xml
+
+ÓRDENES DE COMPRA: 4500004646, 4500004646, 4500004646, 4500004646, 4500004646, 4500004646, 4500004646
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #93
+================================================================================
+UUID: 5BFF328B-17E1-4517-9251-FD2B77D17FB8
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601097
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_F_F394.xml
+
+ÓRDENES DE COMPRA: 4500001746, 4500001746, 4500001746, 4500001746, 4500001746, 4500001746, 4500001746, 4500001746, 4500001746, 4500001746, 4500001746, 4500001746, 4500001746, 4500001746, 4500001746, 4500001746
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #94
+================================================================================
+UUID: 5C0951B9-60D3-4D87-9B0C-239FD5AA691B
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601015
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00112571.xml
+
+ÓRDENES DE COMPRA: 4500003848, 4500003848, 4500003848, 4500003848, 4500003848, 4500003848, 4500003848, 4500003848, 4500003848
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #95
+================================================================================
+UUID: 5CCE8E43-52DB-4E6E-A9A3-ACD37DA9F024
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602666
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00112923.xml
+
+ÓRDENES DE COMPRA: 4500006173, 4500006173, 4500006173, 4500006173, 4500006173, 4500006173
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #96
+================================================================================
+UUID: 5e6fa56f-c25f-4b88-8d54-c33912f7529d
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , 5105614239, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__627.xml
+
+ÓRDENES DE COMPRA: 4500011469, 4500011469, 4500011469, 4500011469, 4500011469, 4500011469
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #97
+================================================================================
+UUID: 616F6605-857D-4789-A942-5BB350A44DC0
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , , , , , , , , , , 5105616929
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_F_00031256.xml
+
+ÓRDENES DE COMPRA: 4500010178, 4500010178, 4500010178, 4500010178
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #98
+================================================================================
+UUID: 625E28DC-34BA-4243-A161-BFE41F196EB3
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105602165
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_PV_00011570.xml
+
+ÓRDENES DE COMPRA: 4500006171, 4500006171, 4500006171, 4500006171, 4500006171
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #99
+================================================================================
+UUID: 62d86550-e855-48b2-9c94-2244266c590e
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105614235, , , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__637.xml
+
+ÓRDENES DE COMPRA: 4500014914
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #100
+================================================================================
+UUID: 63beff5f-63cc-4f85-bb40-65f94d7519bf
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , 5105611729
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_CABF_2025090005.xml
+
+ÓRDENES DE COMPRA: 4500005723
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #101
+================================================================================
+UUID: 64CBAC8B-9925-4382-A96C-2EF2FAD0C3E1
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , 5105611671
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FM_3094.xml
+
+ÓRDENES DE COMPRA: 4500012749, 4500012749, 4500012749, 4500012749, 4500012749, 4500012749, 4500012749, 4500012749, 4500012749, 4500012749, 4500012749, 4500012749, 4500012749, 4500012749, 4500012749, 4500012749, 4500012749, 4500012749, 4500012749, 4500012749, 4500012749
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #102
+================================================================================
+UUID: 6504FBEA-0ECE-461C-9D04-2916F90A8C1F
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105603563
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075760819.xml
+
+ÓRDENES DE COMPRA: 4500007878, 4500007878, 4500007878, 4500007878, 4500007878, 4500007878, 4500007878, 4500007878, 4500007878, 4500007878, 4500007878, 4500007878, 4500007878, 4500007878, 4500007878
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #103
+================================================================================
+UUID: 6601e857-52e4-4711-a741-a76de06e0c05
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105608620, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\2025\9\SCD130709RR0_WEB-AOL_3076.xml
+
+ÓRDENES DE COMPRA: 4500014215
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #104
+================================================================================
+UUID: 68A25720-791C-11F0-A5A2-D7CA388E9393
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105602053, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_DFC2 PEN_3531027.xml
+
+ÓRDENES DE COMPRA: 4500003074
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #105
+================================================================================
+UUID: 68F23A17-9FE7-4C63-B8CD-DED249E9F71A
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105616017
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_B_122623171.xml
+
+ÓRDENES DE COMPRA: 4500020469, 4500020469, 4500020469, 4500020469, 4500020469, 4500020469, 4500020469, 4500020469, 4500020469, 4500020469, 4500020469
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #106
+================================================================================
+UUID: 690F7739-2C97-41C1-A914-0F315DA35435
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105601019
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_PV_00011525.xml
+
+ÓRDENES DE COMPRA: 4500003652, 4500003652, 4500003652, 4500003652, 4500003652, 4500003652, 4500003652, 4500003652
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #107
+================================================================================
+UUID: 694FF547-4293-464E-9EF6-C917EF6AFAB2
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105602770
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FAC_682.xml
+
+ÓRDENES DE COMPRA: 4500005453, 4500005453
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #108
+================================================================================
+UUID: 6A36C257-9FEE-4607-BFE3-16D94A393CAC
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105601001, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00112564.xml
+
+ÓRDENES DE COMPRA: 4500003089, 4500003089, 4500003089, 4500003089, 4500003089, 4500003089, 4500003089, 4500003089, 4500003089, 4500003089, 4500003089, 4500003089, 4500003089, 4500003089, 4500003089, 4500003089, 4500003089, 4500003089, 4500003089, 4500003089, 4500003089, 4500003089
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #109
+================================================================================
+UUID: 6ac0476c-d490-40a0-bd7e-6f6e8cdaa3e3
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105614229, , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__625.xml
+
+ÓRDENES DE COMPRA: 4500001261, 4500001261, 4500001261, 4500001261
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #110
+================================================================================
+UUID: 6AFAF6CD-46C7-458D-BF09-8265DF448601
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105610091
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075686090.xml
+
+ÓRDENES DE COMPRA: 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367, 4500007367
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #111
+================================================================================
+UUID: 6BE88E77-5AB5-4835-9E66-0DFD4CBC4C7A
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105603503
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_PDC_4983.xml
+
+ÓRDENES DE COMPRA: 4500007679, 4500007679, 4500007679, 4500007679, 4500007679, 4500007679, 4500007679, 4500007679, 4500007679
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #112
+================================================================================
+UUID: 6D3C8B02-6262-4D34-90A4-FB5246880C99
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105603792
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076011078.xml
+
+ÓRDENES DE COMPRA: 4500009784, 4500009784, 4500009784, 4500009784, 4500009784, 4500009784, 4500009784, 4500009784, 4500009784, 4500009784, 4500009784, 4500009784, 4500009784, 4500009784
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #113
+================================================================================
+UUID: 6D8D79A8-87CD-4108-89EE-EF64E27D7FB4
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105602894, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_MATRIZ_4322.xml
+
+ÓRDENES DE COMPRA: 4500005958, 4500005958, 4500005958, 4500005958
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #114
+================================================================================
+UUID: 6ECA8F96-3ED0-4B07-B818-D6045AB42AD6
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602010
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00112764.xml
+
+ÓRDENES DE COMPRA: 4500005775
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #115
+================================================================================
+UUID: 6EF55A1C-873F-4247-A50E-BEE1CAA699F9
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105601230, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\2025\8\SCD130709RR0_M_6075399211.xml
+
+ÓRDENES DE COMPRA: 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718, 4500004718
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #116
+================================================================================
+UUID: 6FC6916A-53DE-AC41-9F3B-1CE04CD3E052
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105616045
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_AA_53131.xml
+
+ÓRDENES DE COMPRA: 4500008974, 4500008974, 4500008974, 4500008974, 4500008974, 4500008974
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #117
+================================================================================
+UUID: 700369f2-9740-4b85-848d-6c4e4afeea86
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602578
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_INV2025_4108.xml
+
+ÓRDENES DE COMPRA: 4500005821, 4500005821, 4500005821, 4500005821
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #118
+================================================================================
+UUID: 7062412B-39AF-45F4-949F-D8251D4A4F67
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105602783, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_F_F406.xml
+
+ÓRDENES DE COMPRA: 4500008407, 4500008407
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #119
+================================================================================
+UUID: 71983e87-3875-4ae4-b835-0af8072e0ff2
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , , , , , , , 5105602845
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_C_11841.xml
+
+ÓRDENES DE COMPRA: 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361, 4500004361
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #120
+================================================================================
+UUID: 7422DE84-994B-46E7-9A13-15A1469B8141
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105609787, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076785805.xml
+
+ÓRDENES DE COMPRA: 4500015189, 4500015189, 4500015189, 4500015189, 4500015189, 4500015189, 4500015189, 4500015189
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #121
+================================================================================
+UUID: 7426548C-3D50-B14A-B39D-EEAD0791F0EC
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105603515
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_B_2318.xml
+
+ÓRDENES DE COMPRA: 4500002260, 4500002260, 4500002260, 4500002260, 4500002260, 4500002260, 4500002260, 4500002260, 4500002260, 4500002260, 4500002260, 4500002260, 4500002260, 4500002260, 4500002260
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #122
+================================================================================
+UUID: 74ADEA93-C642-4C96-BEDC-715209141F9E
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105608861
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00113322.xml
+
+ÓRDENES DE COMPRA: 4500009007, 4500009007, 4500009007, 4500009007, 4500009007, 4500009007, 4500009007, 4500009007, 4500009007, 4500009007, 4500009007, 4500009007, 4500009007
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #123
+================================================================================
+UUID: 760AB3AD-78F8-4C94-84CD-7B35C225A492
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602426
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_CEN_10639.xml
+
+ÓRDENES DE COMPRA: 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734, 4500005734
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #124
+================================================================================
+UUID: 76406AD3-7A11-420B-9E03-792A0C55FFE5
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105616046, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_G_2544008403733.xml
+
+ÓRDENES DE COMPRA: 4500022617, 4500022617, 4500022617, 4500022617, 4500022617, 4500022617, 4500022617
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #125
+================================================================================
+UUID: 76d1ddaa-84f6-4c1f-8c43-6d22d5f28aa8
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105609815, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__816.xml
+
+ÓRDENES DE COMPRA: 4500008079, 4500008079
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #126
+================================================================================
+UUID: 78b07786-1a1e-4f83-a157-9da3c77fcfc9
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , , , , , , , , , , , , , , , , , , , 5105609652, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__40.xml
+
+ÓRDENES DE COMPRA: 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630, 4500009630
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #127
+================================================================================
+UUID: 78DD26D7-89BC-4410-B525-D598A746493B
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105603597, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075634365.xml
+
+ÓRDENES DE COMPRA: 4500006870, 4500006870, 4500006870, 4500006870, 4500006870, 4500006870, 4500006870, 4500006870, 4500006870, 4500006870, 4500006870, 4500006870, 4500006870, 4500006870, 4500006870, 4500006870, 4500006870, 4500006870, 4500006870
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #128
+================================================================================
+UUID: 7A5CCA24-EFB0-442D-9D3B-2D4311FD4E8B
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , 5105601161, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FCB_4784.xml
+
+ÓRDENES DE COMPRA: 4500004141
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #129
+================================================================================
+UUID: 7ab01f59-bb02-4cc4-a82e-c872efea6bd0
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , , , , , , , , , , , 5105608467
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__6.xml
+
+ÓRDENES DE COMPRA: 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127, 4500007127
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #130
+================================================================================
+UUID: 7C80CB78-19F4-4580-BBE8-CAF43AAEF633
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , , , , , , , 5105609399
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00112762.xml
+
+ÓRDENES DE COMPRA: 4500004697, 4500004697, 4500004697, 4500004697, 4500004697, 4500004697, 4500004697, 4500004697, 4500004697, 4500004697, 4500004697, 4500004697, 4500004697, 4500004697, 4500004697, 4500004697
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #131
+================================================================================
+UUID: 7d894858-e41a-4577-b4b6-273deb7d05df
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105602799, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_CNCF_2025080118.xml
+
+ÓRDENES DE COMPRA: 4500006502, 4500006502
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #132
+================================================================================
+UUID: 7F3E7044-634F-4DFD-8666-09304D0D5750
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105609788, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076785806.xml
+
+ÓRDENES DE COMPRA: 4500015194, 4500015194, 4500015194, 4500015194, 4500015194, 4500015194, 4500015194, 4500015194, 4500015194, 4500015194, 4500015194, 4500015194
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #133
+================================================================================
+UUID: 80F1691C-36EA-4C07-BE5B-4E0528BDAE9D
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , 5105610077
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075564631.xml
+
+ÓRDENES DE COMPRA: 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329, 4500006329
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #134
+================================================================================
+UUID: 81A6BD1F-1683-4821-B4A2-1B143325B60F
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105605208, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075306721.xml
+
+ÓRDENES DE COMPRA: 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543, 4500004543
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #135
+================================================================================
+UUID: 852395DD-CD32-4068-BC15-083359EA7EFE
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105610082
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075634747.xml
+
+ÓRDENES DE COMPRA: 4500007057, 4500007057, 4500007057, 4500007057, 4500007057, 4500007057, 4500007057, 4500007057, 4500007057, 4500007057
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #136
+================================================================================
+UUID: 852D7B14-AC28-446E-B8F9-4F5E7650D06A
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105603033
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00113040.xml
+
+ÓRDENES DE COMPRA: 4500007358, 4500007358, 4500007358, 4500007358, 4500007358
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #137
+================================================================================
+UUID: 8770DED0-9CC0-454C-A730-C107DB059C3C
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105609843
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_CCHBC_960560.xml
+
+ÓRDENES DE COMPRA: 4500006362, 4500006362, 4500006362, 4500006362, 4500006362, 4500006362, 4500006362
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #138
+================================================================================
+UUID: 87F3CDC3-3FA5-4813-9899-A6E4EFAE26AD
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105610075
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075552069.xml
+
+ÓRDENES DE COMPRA: 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289, 4500006289
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #139
+================================================================================
+UUID: 886c6b79-42bd-4f22-a68d-53301a202e2e
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105615894
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__660.xml
+
+ÓRDENES DE COMPRA: 4500002242, 4500002242, 4500002242, 4500002242, 4500002242, 4500002242, 4500002242
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #140
+================================================================================
+UUID: 89B58435-60A4-42E1-8542-9E2F75F255F7
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105613581
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_2025_4802.xml
+
+ÓRDENES DE COMPRA: 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323, 4500015323
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #141
+================================================================================
+UUID: 8B1173D1-F905-4128-A5D9-2873B1C66CFB
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105600920
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00112299.xml
+
+ÓRDENES DE COMPRA: 4500003077, 4500003077, 4500003077, 4500003077, 4500003077, 4500003077, 4500003077, 4500003077, 4500003077, 4500003077, 4500003077, 4500003077, 4500003077, 4500003077
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #142
+================================================================================
+UUID: 8CC7F4A0-18B7-4F7B-ADDD-F17436067667
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105603492
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075575985.xml
+
+ÓRDENES DE COMPRA: 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485, 4500006485
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #143
+================================================================================
+UUID: 8ce77431-60e1-4553-aeb3-cc8fbc8be955
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105602790, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__790.xml
+
+ÓRDENES DE COMPRA: 4500006098
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #144
+================================================================================
+UUID: 8D31C590-B6D3-4CB4-84A6-6E3B1F3B2924
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105604506, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_ZC04_204000780.xml
+
+ÓRDENES DE COMPRA: 4500008774, 4500008774, 4500008774, 4500008774, 4500008774, 4500008774, 4500008774, 4500008774, 4500008774, 4500008774, 4500008774, 4500008774, 4500008774, 4500008774, 4500008774, 4500008774, 4500008774, 4500008774
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #145
+================================================================================
+UUID: 8f35b9c8-bbbf-45b7-840c-e1e3e50929a3
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , 5105614228
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__641.xml
+
+ÓRDENES DE COMPRA: 4500014835
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #146
+================================================================================
+UUID: 8FD5B0B5-F3AD-486C-B608-217B456DA568
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105600954
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075262323.xml
+
+ÓRDENES DE COMPRA: 4500004294, 4500004294, 4500004294, 4500004294, 4500004294, 4500004294, 4500004294, 4500004294, 4500004294, 4500004294, 4500004294, 4500004294, 4500004294, 4500004294, 4500004294, 4500004294, 4500004294, 4500004294, 4500004294, 4500004294
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #147
+================================================================================
+UUID: 903d8e74-d877-4095-b008-6c4578377297
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105616755, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_A_8913.xml
+
+ÓRDENES DE COMPRA: 4500017155, 4500017155
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #148
+================================================================================
+UUID: 911D1107-D34B-4F7D-9D6F-376AB317AE51
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105603789
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_ZC04_204000808.xml
+
+ÓRDENES DE COMPRA: 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734, 4500007734
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #149
+================================================================================
+UUID: 938BEE90-7157-11F0-8C12-F92BFF669616
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , , , , , , , 5105609732, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_AV_9045966004.xml
+
+ÓRDENES DE COMPRA: 4500008736, 4500008736, 4500008736, 4500008736, 4500008736, 4500008736, 4500008736
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #150
+================================================================================
+UUID: 9395573A-7D60-4050-AFB4-18270AFC339E
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105603600
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_PV_00011555.xml
+
+ÓRDENES DE COMPRA: 4500005771, 4500005771, 4500005771, 4500005771, 4500005771, 4500005771, 4500005771, 4500005771, 4500005771
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #151
+================================================================================
+UUID: 96E0F08E-CC85-4EB7-9C6E-F30E1F278B39
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , 5105615941, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_MCDBH_364410.xml
+
+ÓRDENES DE COMPRA: 4500009577, 4500009577, 4500009577, 4500009577
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #152
+================================================================================
+UUID: 976C2A1D-EDE5-575B-BC44-2A987180ED2D
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602663
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__697.xml
+
+ÓRDENES DE COMPRA: 4500005731, 4500005731, 4500005731, 4500005731, 4500005731, 4500005731, 4500005731, 4500005731, 4500005731, 4500005731, 4500005731, 4500005731
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #153
+================================================================================
+UUID: 981E0B7F-03C3-4D57-B400-8B0E352737CC
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105609615, , , , , , , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_CK_157885.xml
+
+ÓRDENES DE COMPRA: 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094, 4500001094
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #154
+================================================================================
+UUID: 998c817e-bfc8-4aed-83dd-dbfafdbe4ad6
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , 5105604288
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_S_11120.xml
+
+ÓRDENES DE COMPRA: 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691, 4500002691
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #155
+================================================================================
+UUID: 9a2439a3-070f-4589-a290-6a57a3db5595
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , 5105602422
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_PVF_2025080224.xml
+
+ÓRDENES DE COMPRA: 4500006502, 4500006502, 4500006502, 4500006502, 4500006502
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #156
+================================================================================
+UUID: 9a692509-798a-4c74-a54d-d3e1ddeef333
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105614237
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__643.xml
+
+ÓRDENES DE COMPRA: 4500014830
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #157
+================================================================================
+UUID: 9B2504D6-1DEC-4597-AEDC-55A56234855A
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601229
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__2104.xml
+
+ÓRDENES DE COMPRA: 4500005491, 4500005491, 4500005491, 4500005491, 4500005491, 4500005491, 4500005491
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #158
+================================================================================
+UUID: 9BF1668A-1C8A-4FC4-AD91-59F0605CFBF2
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105608258, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00113321.xml
+
+ÓRDENES DE COMPRA: 4500008909, 4500008909, 4500008909, 4500008909, 4500008909, 4500008909, 4500008909
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #159
+================================================================================
+UUID: 9C7EC467-FFA2-41A0-B077-A6E7B1DD8147
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105608910, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_5021000_11553.xml
+
+ÓRDENES DE COMPRA: 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997, 4500002997
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #160
+================================================================================
+UUID: 9CBFAC46-F1CC-445A-8614-47A164F72EFD
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105610130, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075796053.xml
+
+ÓRDENES DE COMPRA: 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833, 4500007833
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #161
+================================================================================
+UUID: 9DAD5E70-AC2E-416A-9E85-05BF1D87B362
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601908
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__26022.xml
+
+ÓRDENES DE COMPRA: 4500000212
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #162
+================================================================================
+UUID: 9E1C7685-AEA9-4E35-BF69-6696048A6194
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105600996, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_A_24068.xml
+
+ÓRDENES DE COMPRA: 4500000832
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #163
+================================================================================
+UUID: 9ff50b56-d4be-4621-904f-df574d39b881
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105609719, , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__815.xml
+
+ÓRDENES DE COMPRA: 4500006098
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #164
+================================================================================
+UUID: A00BCA25-4B2B-4101-B0DA-2B46BF993A74
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , 5105605195
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075223005.xml
+
+ÓRDENES DE COMPRA: 4500004025, 4500004025, 4500004025, 4500004025, 4500004025, 4500004025, 4500004025, 4500004025, 4500004025, 4500004025, 4500004025, 4500004025, 4500004025, 4500004025, 4500004025, 4500004025, 4500004025, 4500004025, 4500004025, 4500004025, 4500004025, 4500004025
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #165
+================================================================================
+UUID: A0D1CB7B-0709-4187-B1E6-CC2355B9E59A
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602406
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075291393.xml
+
+ÓRDENES DE COMPRA: 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166, 4500004166
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #166
+================================================================================
+UUID: A0E5EE2B-D6B2-4F7D-A0BE-22D097DB2918
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601231
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__2105.xml
+
+ÓRDENES DE COMPRA: 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590, 4500004590
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #167
+================================================================================
+UUID: A197D92E-A5EF-42A5-9C68-8CCB937EB918
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105610100, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075787265.xml
+
+ÓRDENES DE COMPRA: 4500007782, 4500007782, 4500007782, 4500007782, 4500007782, 4500007782, 4500007782, 4500007782
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #168
+================================================================================
+UUID: A3F15578-791D-11F0-A2E2-47E29948D6B1
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601823
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_DFC2 PEN_3531029.xml
+
+ÓRDENES DE COMPRA: 4500003013, 4500003013, 4500003013, 4500003013, 4500003013
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #169
+================================================================================
+UUID: A3F8AAAF-BC7F-41A2-815A-0957907B70E0
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , , , , , , , , , , , , 5105613721, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_PV_00011727.xml
+
+ÓRDENES DE COMPRA: 4500013340, 4500013340, 4500013340, 4500013340, 4500013340, 4500013340, 4500013340, 4500013340, 4500013340, 4500013340, 4500013340, 4500013340
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #170
+================================================================================
+UUID: A481FF12-D63B-4D5F-8812-2E6FC207E9FB
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105603097, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00112765.xml
+
+ÓRDENES DE COMPRA: 4500005679
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #171
+================================================================================
+UUID: a5575bce-fe65-4bce-aa86-b595c4d39343
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105610498, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FE_03662163.xml
+
+ÓRDENES DE COMPRA: 4500015316, 4500015316, 4500015316, 4500015316, 4500015316, 4500015316, 4500015316, 4500015316, 4500015316, 4500015316, 4500015316
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #172
+================================================================================
+UUID: A57A389F-B5D9-4D11-82FE-F18DA7C293B3
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601028
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00112578.xml
+
+ÓRDENES DE COMPRA: 4500004131, 4500004131
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #173
+================================================================================
+UUID: A67E470F-417F-442B-ADE0-1E419669F8DB
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602456
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__4148.xml
+
+ÓRDENES DE COMPRA: 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470, 4500006470
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #174
+================================================================================
+UUID: A76252CF-194A-4C01-A4D1-D38F19237153
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601758
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075121949.xml
+
+ÓRDENES DE COMPRA: 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395, 4500003395
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #175
+================================================================================
+UUID: A81D04F3-2C64-4874-9197-4062E8B2C18A
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105610101
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075788380.xml
+
+ÓRDENES DE COMPRA: 4500007785, 4500007785, 4500007785, 4500007785, 4500007785, 4500007785, 4500007785
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #176
+================================================================================
+UUID: A9023196-CD96-44F3-9A34-CE119502001F
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601216
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__2102.xml
+
+ÓRDENES DE COMPRA: 4500004574, 4500004574, 4500004574, 4500004574, 4500004574, 4500004574, 4500004574, 4500004574
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #177
+================================================================================
+UUID: AA5BD3F5-11A2-49ED-B50B-73768D8B0C4A
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105606298, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_F_00031161.xml
+
+ÓRDENES DE COMPRA: 4500008288, 4500008288, 4500008288, 4500008288, 4500008288
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #178
+================================================================================
+UUID: AB5530B3-4973-4CF7-94D5-B92A4DFB2E45
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105611491
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FM_2569.xml
+
+ÓRDENES DE COMPRA: 4500009080, 4500009080, 4500009080, 4500009080, 4500009080, 4500009080, 4500009080, 4500009080, 4500009080, 4500009080, 4500009080, 4500009080, 4500009080, 4500009080
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #179
+================================================================================
+UUID: AC134004-38D2-4ABA-9541-4EDCF96C17A0
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , 5105610099
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075771354.xml
+
+ÓRDENES DE COMPRA: 4500008057, 4500008057, 4500008057, 4500008057, 4500008057, 4500008057, 4500008057, 4500008057, 4500008057, 4500008057, 4500008057, 4500008057, 4500008057, 4500008057, 4500008057, 4500008057, 4500008057, 4500008057, 4500008057, 4500008057, 4500008057, 4500008057
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #180
+================================================================================
+UUID: AD12FC61-694E-4733-96B1-47F0958E794F
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105612332, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FM_2383.xml
+
+ÓRDENES DE COMPRA: 4500007195, 4500007195, 4500007195, 4500007195, 4500007195, 4500007195, 4500007195, 4500007195, 4500007195, 4500007195, 4500007195, 4500007195, 4500007195, 4500007195, 4500007195, 4500007195, 4500007195, 4500007195, 4500007195
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #181
+================================================================================
+UUID: AE23466F-9041-484B-BBE9-C61243D48EC8
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105611933
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075968972.xml
+
+ÓRDENES DE COMPRA: 4500009546, 4500009546, 4500009546, 4500009546, 4500009546, 4500009546, 4500009546, 4500009546, 4500009546, 4500009546, 4500009546
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #182
+================================================================================
+UUID: AE5EE8A7-E69A-45D2-B7F2-E97D19264908
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105609786, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076785804.xml
+
+ÓRDENES DE COMPRA: 4500015187, 4500015187, 4500015187, 4500015187, 4500015187, 4500015187, 4500015187, 4500015187, 4500015187, 4500015187, 4500015187, 4500015187, 4500015187, 4500015187, 4500015187, 4500015187, 4500015187, 4500015187, 4500015187
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #183
+================================================================================
+UUID: af529a4f-ef12-4b80-8844-ee91443b0979
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602801
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_CNCF_2025080110.xml
+
+ÓRDENES DE COMPRA: 4500005723, 4500005723, 4500005723, 4500005723, 4500005723, 4500005723
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #184
+================================================================================
+UUID: B08BED7F-E6A7-4F44-A8C6-E0C99A878FC4
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105605204, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075291398.xml
+
+ÓRDENES DE COMPRA: 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195, 4500004195
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #185
+================================================================================
+UUID: B0976246-B750-46CA-9C99-9C5C432C587D
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , , , , , , , , , , , , , , , , , , , 5105611919
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_F_00031079.xml
+
+ÓRDENES DE COMPRA: 4500005291, 4500005291, 4500005291, 4500005291, 4500005291, 4500005291, 4500005291, 4500005291, 4500005291, 4500005291, 4500005291, 4500005291, 4500005291, 4500005291, 4500005291, 4500005291, 4500005291
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #186
+================================================================================
+UUID: B0DB73FA-B0D5-46B0-872B-8B136D2CD655
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105611936, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076019012.xml
+
+ÓRDENES DE COMPRA: 4500009942, 4500009942, 4500009942, 4500009942, 4500009942, 4500009942, 4500009942, 4500009942, 4500009942, 4500009942, 4500009942, 4500009942, 4500009942, 4500009942, 4500009942, 4500009942, 4500009942
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #187
+================================================================================
+UUID: B284D765-9E61-4765-B5F5-1A912156D825
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105614394, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_A_79851.xml
+
+ÓRDENES DE COMPRA: 4500014404, 4500014404, 4500014404, 4500014404, 4500014404, 4500014404, 4500014404, 4500014404
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #188
+================================================================================
+UUID: b2e3023e-a3b0-4fb2-bc15-4b79248cbf93
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105609669, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_COZF_2025100001.xml
+
+ÓRDENES DE COMPRA: 4500014123, 4500014123, 4500014123, 4500014123, 4500014123, 4500014123
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #189
+================================================================================
+UUID: B44988F0-E6EB-437D-83DD-B7EB6B00A428
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105612375, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__3931.xml
+
+ÓRDENES DE COMPRA: 4500003275, 4500003275, 4500003275, 4500003275, 4500003275, 4500003275, 4500003275
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #190
+================================================================================
+UUID: B7460EB7-7F24-458C-87E2-3E98700E05C3
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , 5105603662
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075787240.xml
+
+ÓRDENES DE COMPRA: 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879, 4500007879
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #191
+================================================================================
+UUID: b953b567-6f34-48d1-bd44-e088a5953eab
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602615
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__6882.xml
+
+ÓRDENES DE COMPRA: 4500005930
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #192
+================================================================================
+UUID: B9E7EE6B-12BC-4EFE-88AF-CAE8C0F2A63A
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602893
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_MATRIZ_4323.xml
+
+ÓRDENES DE COMPRA: 4500005958, 4500005958, 4500005958
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #193
+================================================================================
+UUID: BAB1A2DD-EA88-452E-BF03-BB0B04F0AEB4
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105609840, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_CCHBC_960550.xml
+
+ÓRDENES DE COMPRA: 4500006356, 4500006356, 4500006356, 4500006356, 4500006356, 4500006356, 4500006356
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #194
+================================================================================
+UUID: BAEFBBE4-322B-48F9-BD50-4244651811D4
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105612007, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076380018.xml
+
+ÓRDENES DE COMPRA: 4500011959, 4500011959, 4500011959, 4500011959, 4500011959, 4500011959, 4500011959, 4500011959, 4500011959, 4500011959, 4500011959, 4500011959, 4500011959, 4500011959, 4500011959, 4500011959, 4500011959
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #195
+================================================================================
+UUID: BAFABF7B-F0E5-4D44-8572-516FCFA4B76E
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105611753, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00113802.xml
+
+ÓRDENES DE COMPRA: 4500013976, 4500013976
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #196
+================================================================================
+UUID: BB07AD07-4CEB-44BC-9F54-D3574A6CB931
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105610895
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_PDC_5008.xml
+
+ÓRDENES DE COMPRA: 4500014443, 4500014443, 4500014443, 4500014443, 4500014443, 4500014443, 4500014443, 4500014443, 4500014443, 4500014443, 4500014443, 4500014443
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #197
+================================================================================
+UUID: BB1B363F-8173-4322-92D3-4DDE51DC6C8E
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , , , 5105607835, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00113056.xml
+
+ÓRDENES DE COMPRA: 4500007745, 4500007745
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #198
+================================================================================
+UUID: BB1BF434-1474-4CDF-9E23-4F3A720DC806
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105603547
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075720045.xml
+
+ÓRDENES DE COMPRA: 4500007569, 4500007569, 4500007569, 4500007569
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #199
+================================================================================
+UUID: bbce9719-3157-4d4b-be82-5034f14afdba
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105615891, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__662.xml
+
+ÓRDENES DE COMPRA: 4500011434, 4500011434
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #200
+================================================================================
+UUID: bd10e704-a6c4-4f12-8205-8cfa42636f3b
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105610825, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FE_03682376.xml
+
+ÓRDENES DE COMPRA: 4500015754, 4500015754, 4500015754, 4500015754, 4500015754, 4500015754, 4500015754, 4500015754, 4500015754, 4500015754, 4500015754, 4500015754, 4500015754, 4500015754
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #201
+================================================================================
+UUID: BDD5C502-14A9-40C2-B7E4-BB073D75132B
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105611937, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076042983.xml
+
+ÓRDENES DE COMPRA: 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828, 4500009828
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #202
+================================================================================
+UUID: BDDB44FE-C18D-46AC-8D09-7AF848DC3B5A
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105611975, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076194669.xml
+
+ÓRDENES DE COMPRA: 4500010879, 4500010879, 4500010879, 4500010879, 4500010879, 4500010879, 4500010879, 4500010879, 4500010879, 4500010879, 4500010879, 4500010879, 4500010879, 4500010879, 4500010879, 4500010879, 4500010879, 4500010879, 4500010879, 4500010879
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #203
+================================================================================
+UUID: BEB1DFD4-F726-447D-81D3-2661F9B9B70B
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602753
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_PV_00011569.xml
+
+ÓRDENES DE COMPRA: 4500005644, 4500005644, 4500005644, 4500005644, 4500005644, 4500005644, 4500005644, 4500005644, 4500005644, 4500005644, 4500005644, 4500005644, 4500005644, 4500005644
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #204
+================================================================================
+UUID: bf4bea13-2bd4-4f1e-be7a-c3e0992e8e5d
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105609875, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__52.xml
+
+ÓRDENES DE COMPRA: 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595, 4500009595
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #205
+================================================================================
+UUID: BF7E5720-A279-4A48-9CC6-B9EDC2CAF54A
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105603786, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_ZC04_204000811.xml
+
+ÓRDENES DE COMPRA: 4500007346, 4500007346
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #206
+================================================================================
+UUID: bfeefe3c-a6d3-4da4-9b64-de0cc2cad485
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602787
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__791.xml
+
+ÓRDENES DE COMPRA: 4500006101
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #207
+================================================================================
+UUID: C0B796A4-5B9C-4916-ABA1-99639226C672
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , 5105609857
+Archivo XML: nan
+
+ÓRDENES DE COMPRA: Error parseando - Unterminated string starting at: line 1 column 32747 (char 32746)
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #209
+================================================================================
+UUID: C0E7B96B-E32B-4BCE-AC94-7015371AAF58
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105610080
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075620160.xml
+
+ÓRDENES DE COMPRA: 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858, 4500006858
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #210
+================================================================================
+UUID: C25D9C9B-F583-4C5B-83F1-8C67E53CA541
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601198
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075312104.xml
+
+ÓRDENES DE COMPRA: 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608, 4500004608
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #211
+================================================================================
+UUID: C2DCC930-409E-4BCB-B285-08109E3BE4F5
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105603843
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076044544.xml
+
+ÓRDENES DE COMPRA: 4500009907, 4500009907, 4500009907, 4500009907, 4500009907, 4500009907, 4500009907, 4500009907, 4500009907, 4500009907, 4500009907, 4500009907, 4500009907, 4500009907, 4500009907, 4500009907, 4500009907
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #212
+================================================================================
+UUID: C34BAAA8-905A-4CB9-9A8C-0B7FEF2222F3
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105613167, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FM_2563.xml
+
+ÓRDENES DE COMPRA: 4500005605, 4500005605, 4500005605, 4500005605, 4500005605, 4500005605, 4500005605, 4500005605, 4500005605, 4500005605, 4500005605, 4500005605, 4500005605, 4500005605, 4500005605, 4500005605
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #213
+================================================================================
+UUID: C3EE73A3-D5CD-45AE-876A-1866CF1446BE
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105603781, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__27792.xml
+
+ÓRDENES DE COMPRA: 4500000048, 4500000048, 4500000048, 4500000048, 4500000048, 4500000048, 4500000048, 4500000048, 4500000048, 4500000048, 4500000048
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #214
+================================================================================
+UUID: C45BAF65-0C1E-4CDA-999B-E97862702937
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105605201
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075246116.xml
+
+ÓRDENES DE COMPRA: 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889, 4500003889
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #215
+================================================================================
+UUID: C54D1CCA-9D46-4F6A-A284-51157B718EA6
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105612413
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6074931176.xml
+
+ÓRDENES DE COMPRA: 4500002959, 4500002959, 4500002959, 4500002959, 4500002959, 4500002959, 4500002959, 4500002959, 4500002959, 4500002959, 4500002959, 4500002959, 4500002959, 4500002959, 4500002959, 4500002959, 4500002959, 4500002959
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #216
+================================================================================
+UUID: C6300D81-377C-451E-8E6F-AC628C0C682A
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105602020
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_JG_276.xml
+
+ÓRDENES DE COMPRA: 4500006425
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #217
+================================================================================
+UUID: C7C8E2EF-083B-4671-BBE8-10E94F1978C2
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105610881, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\2025\9\SCD130709RR0_F_12568.xml
+
+ÓRDENES DE COMPRA: 4500012957
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #218
+================================================================================
+UUID: C84F893D-7942-434F-A5D3-4C3CFC0E2F2F
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105605479, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_C_11947.xml
+
+ÓRDENES DE COMPRA: 4500009341, 4500009341, 4500009341, 4500009341, 4500009341, 4500009341, 4500009341, 4500009341, 4500009341, 4500009341, 4500009341, 4500009341, 4500009341, 4500009341
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #219
+================================================================================
+UUID: C90BB6D8-D099-4C6C-8CC9-3D83E555619B
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105610102, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075793734.xml
+
+ÓRDENES DE COMPRA: 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013, 4500008013
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #220
+================================================================================
+UUID: CBEBDC9C-FF50-4384-9F60-F2588713C05C
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , 5105610046
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075476543.xml
+
+ÓRDENES DE COMPRA: 4500005938, 4500005938, 4500005938, 4500005938, 4500005938, 4500005938, 4500005938, 4500005938, 4500005938, 4500005938, 4500005938, 4500005938, 4500005938, 4500005938, 4500005938, 4500005938, 4500005938, 4500005938, 4500005938, 4500005938, 4500005938
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #221
+================================================================================
+UUID: CC311B99-0790-4ACE-AE74-201836629824
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105609894
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00113601.xml
+
+ÓRDENES DE COMPRA: 4500008915, 4500008915, 4500008915, 4500008915, 4500008915, 4500008915, 4500008915
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #222
+================================================================================
+UUID: CE5CE8AE-99D4-4EB7-B514-9E494C6B6103
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601779
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__2109.xml
+
+ÓRDENES DE COMPRA: 4500005207, 4500005207, 4500005207, 4500005207, 4500005207, 4500005207, 4500005207, 4500005207, 4500005207, 4500005207, 4500005207, 4500005207, 4500005207, 4500005207, 4500005207, 4500005207, 4500005207, 4500005207
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #223
+================================================================================
+UUID: D0AED5F3-380B-4077-9667-711286D6D791
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105614363
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_PV_00011745.xml
+
+ÓRDENES DE COMPRA: 4500014421, 4500014421, 4500014421, 4500014421
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #224
+================================================================================
+UUID: D20544D7-D3C5-42BB-9814-EB71BE5096E5
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105609784
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076784942.xml
+
+ÓRDENES DE COMPRA: 4500015100, 4500015100, 4500015100, 4500015100, 4500015100, 4500015100
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #225
+================================================================================
+UUID: D20C987B-E98E-4A94-9FF4-76B0A56A1431
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , 5105609655, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__5427.xml
+
+ÓRDENES DE COMPRA: 4500000894, 4500000894, 4500000894, 4500000894, 4500000894, 4500000894, 4500000894, 4500000894, 4500000894, 4500000894, 4500000894, 4500000894, 4500000894
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #226
+================================================================================
+UUID: D33E00AC-3585-4E32-8C7F-D88302975E87
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602575
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_B_6853.xml
+
+ÓRDENES DE COMPRA: 4500007753, 4500007753, 4500007753, 4500007753
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #227
+================================================================================
+UUID: D349820D-DF2D-4931-95C7-B31D939255EA
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105604057, , , , , , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_CEN_10644.xml
+
+ÓRDENES DE COMPRA: 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357, 4500006357
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #228
+================================================================================
+UUID: d430c4e0-4c41-4224-bd91-238831308ad4
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105615877
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__650.xml
+
+ÓRDENES DE COMPRA: 4500002508, 4500002508, 4500002508, 4500002508
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #229
+================================================================================
+UUID: d54fb230-81ed-40b8-9cda-a686fa011d4e
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105607475, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FE_03597613.xml
+
+ÓRDENES DE COMPRA: 4500013183, 4500013183, 4500013183, 4500013183, 4500013183, 4500013183, 4500013183, 4500013183, 4500013183, 4500013183
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #230
+================================================================================
+UUID: D57AF46B-2D8C-42BD-83F9-DC81713B77E3
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105603777
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__26070.xml
+
+ÓRDENES DE COMPRA: 4500007665, 4500007665
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #231
+================================================================================
+UUID: D663DE27-72F8-4BD7-80AF-0365F1B52B1A
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601005
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_PV_00011524.xml
+
+ÓRDENES DE COMPRA: 4500003649, 4500003649, 4500003649, 4500003649
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #232
+================================================================================
+UUID: d6d084c6-cd2d-4abd-8a0b-5ac83cb4d5b3
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105614231, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__638.xml
+
+ÓRDENES DE COMPRA: 4500014916
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #233
+================================================================================
+UUID: D71ECBE0-7789-476E-AF96-11D889B0B54E
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , , , 5105613720, , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_PV_00011704.xml
+
+ÓRDENES DE COMPRA: 4500011221, 4500011221, 4500011221, 4500011221, 4500011221
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #234
+================================================================================
+UUID: D78F871D-8FE2-4212-B293-6C0F2FB34372
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , 5105605224
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075306839.xml
+
+ÓRDENES DE COMPRA: 4500004516, 4500004516, 4500004516, 4500004516, 4500004516, 4500004516, 4500004516, 4500004516, 4500004516, 4500004516, 4500004516, 4500004516, 4500004516, 4500004516, 4500004516, 4500004516, 4500004516
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #235
+================================================================================
+UUID: d99fec19-acaa-4be7-8cee-553b59b84cf3
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , 5105615886
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__669.xml
+
+ÓRDENES DE COMPRA: 4500011474, 4500011474, 4500011474, 4500011474, 4500011474
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #236
+================================================================================
+UUID: D9DE524C-C3A9-46FF-BFBE-7A968F21D4D2
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105607838, , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00113055.xml
+
+ÓRDENES DE COMPRA: 4500007502, 4500007502, 4500007502, 4500007502, 4500007502, 4500007502, 4500007502
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #237
+================================================================================
+UUID: DB6E0C02-5AB0-4333-9C1F-2DFB32A91FDD
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601957
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_A_21965.xml
+
+ÓRDENES DE COMPRA: 4500007064, 4500007064, 4500007064, 4500007064, 4500007064, 4500007064, 4500007064, 4500007064, 4500007064, 4500007064, 4500007064, 4500007064, 4500007064, 4500007064, 4500007064
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #238
+================================================================================
+UUID: dd2a1f85-8a22-4191-b0ab-db8ff3404f4b
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105609680, , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_C_20861.xml
+
+ÓRDENES DE COMPRA: 4500009010, 4500009010, 4500009010, 4500009010, 4500009010, 4500009010, 4500009010, 4500009010, 4500009010, 4500009010, 4500009010, 4500009010, 4500009010, 4500009010, 4500009010, 4500009010
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #239
+================================================================================
+UUID: de537b1a-6416-4fd4-8124-6dbb9f6a5cfb
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105602429, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_PVF_2025080226.xml
+
+ÓRDENES DE COMPRA: 4500006502, 4500006502, 4500006502, 4500006502, 4500006502
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #240
+================================================================================
+UUID: DFAF223E-87C2-4565-B245-F5DF73703C46
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105611507, , , , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_PV_00011783.xml
+
+ÓRDENES DE COMPRA: 4500006301, 4500006301, 4500006301, 4500006301, 4500006301, 4500006301, 4500006301
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #241
+================================================================================
+UUID: E0646BDB-2DD0-44B0-9407-BC58F07AC4F7
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105605232
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075464787.xml
+
+ÓRDENES DE COMPRA: 4500005743, 4500005743, 4500005743, 4500005743, 4500005743, 4500005743, 4500005743, 4500005743, 4500005743, 4500005743
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #242
+================================================================================
+UUID: E4699710-34CF-4AC6-B21E-A4AD3121911D
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105601281
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_C_11879.xml
+
+ÓRDENES DE COMPRA: 4500005867, 4500005867, 4500005867, 4500005867, 4500005867, 4500005867, 4500005867, 4500005867, 4500005867, 4500005867, 4500005867, 4500005867, 4500005867, 4500005867
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #243
+================================================================================
+UUID: E6027AB9-8FC8-473D-B0AB-79E608B67371
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105602583
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_A_256.xml
+
+ÓRDENES DE COMPRA: 4500001436, 4500001436, 4500001436
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #244
+================================================================================
+UUID: E8DF4AEE-35FB-4DBA-BCF9-CC12DE9A5231
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105610013, , , , 
+Archivo XML: nan
+
+ÓRDENES DE COMPRA: Error parseando - Expecting ':' delimiter: line 1 column 32760 (char 32759)
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #247
+================================================================================
+UUID: E920AA8F-05E7-4FF7-ACED-9C465BDAE8E9
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105604904
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075242821.xml
+
+ÓRDENES DE COMPRA: 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821, 4500003821
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #248
+================================================================================
+UUID: E95831FF-81FF-11F0-BC34-A7AED6407D45
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , 5105602457
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_DFC2 PEN_3531495.xml
+
+ÓRDENES DE COMPRA: 4500006709, 4500006709
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #249
+================================================================================
+UUID: EA3E68AC-0223-427F-B7ED-9B9D2C515853
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105615439, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_1bb4_9g32b77a7.xml
+
+ÓRDENES DE COMPRA: 4500003247, 4500003247, 4500003247, 4500003247, 4500003247, 4500003247, 4500003247, 4500003247, 4500003247, 4500003247, 4500003247, 4500003247, 4500003247
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #250
+================================================================================
+UUID: EA766691-DDA5-4123-9AEE-17CCE1B047E5
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105604933
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075308937.xml
+
+ÓRDENES DE COMPRA: 4500004620, 4500004620, 4500004620, 4500004620, 4500004620, 4500004620, 4500004620, 4500004620, 4500004620, 4500004620, 4500004620, 4500004620, 4500004620, 4500004620, 4500004620, 4500004620, 4500004620, 4500004620, 4500004620, 4500004620, 4500004620, 4500004620
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #251
+================================================================================
+UUID: EA8F38D7-8412-4DE0-A9CE-690EBCE01F91
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105601851
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075261893.xml
+
+ÓRDENES DE COMPRA: 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288, 4500004288
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #252
+================================================================================
+UUID: EC1A4910-3321-4129-9E0E-521E2444792E
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105611526, , , , , , , , , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_00113122.xml
+
+ÓRDENES DE COMPRA: 4500008202, 4500008202, 4500008202, 4500008202, 4500008202, 4500008202, 4500008202, 4500008202, 4500008202, 4500008202
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #253
+================================================================================
+UUID: ED44047A-DB2C-4D25-BD1B-9E5BDADAE890
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , 5105603015
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_CFDI_41968.xml
+
+ÓRDENES DE COMPRA: 4500004014
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #254
+================================================================================
+UUID: ED5F5FDA-6E6D-4BB3-849B-02B142B6EB56
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105605206, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075304759.xml
+
+ÓRDENES DE COMPRA: 4500004549, 4500004549, 4500004549, 4500004549, 4500004549, 4500004549, 4500004549, 4500004549, 4500004549, 4500004549, 4500004549, 4500004549, 4500004549, 4500004549, 4500004549, 4500004549, 4500004549
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #255
+================================================================================
+UUID: ee1b7f14-9717-4431-a8e3-2d829691e215
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105604287, , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_S_11118.xml
+
+ÓRDENES DE COMPRA: 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951, 4500000951
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #256
+================================================================================
+UUID: EE9C666C-96F0-422C-8D32-5D6F60F549BC
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , , , , 5105602781
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_F_F405.xml
+
+ÓRDENES DE COMPRA: 4500008402, 4500008402, 4500008402
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #257
+================================================================================
+UUID: F096D103-CF2D-4F02-8EF4-EF5B984C1496
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , , , , , , , , 5105616381
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FC_18526.xml
+
+ÓRDENES DE COMPRA: 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235, 4500009235
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #258
+================================================================================
+UUID: f0dac059-d062-464b-897b-5750e89fb924
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , 5105615889
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__661.xml
+
+ÓRDENES DE COMPRA: 4500011434, 4500011434, 4500011434
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #259
+================================================================================
+UUID: F3A4F55A-1AF1-4FAF-AF03-5F2755151C89
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105611153, , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_GP_GP723.xml
+
+ÓRDENES DE COMPRA: 4500014298, 4500014298
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #260
+================================================================================
+UUID: F577171E-6292-4AC0-846E-21D4DF338B9B
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105611973, 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076117318.xml
+
+ÓRDENES DE COMPRA: 4500010093, 4500010093, 4500010093, 4500010093, 4500010093, 4500010093, 4500010093, 4500010093, 4500010093, 4500010093, 4500010093, 4500010093, 4500010093, 4500010093, 4500010093
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #261
+================================================================================
+UUID: F59F4382-5A86-40D4-B8C7-F71E4D8A617E
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , 5105611972
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6076097326.xml
+
+ÓRDENES DE COMPRA: 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214, 4500010214
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #262
+================================================================================
+UUID: f72d792c-6bb6-4f60-b3fb-eb8521e434d9
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105609874, , , , , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__51.xml
+
+ÓRDENES DE COMPRA: 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594, 4500009594
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #263
+================================================================================
+UUID: F7B8FE84-6A41-11F0-942F-5B23A8E893D0
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105602051, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_FAE_144906.xml
+
+ÓRDENES DE COMPRA: 4500007393, 4500007393, 4500007393, 4500007393, 4500007393, 4500007393
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #264
+================================================================================
+UUID: FBAE5754-52F5-52AE-AFAF-A07D835C86AC
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105601992, , , , , , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__680.xml
+
+ÓRDENES DE COMPRA: 4500004606, 4500004606, 4500004606, 4500004606
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #265
+================================================================================
+UUID: FD645C8F-2498-41C3-8702-98B66286EBB2
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , 5105610067
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075551627.xml
+
+ÓRDENES DE COMPRA: 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774, 4500006774
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #266
+================================================================================
+UUID: FF1EA3E5-5A2C-4A65-925D-5882FE0082B5
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: 5105604907, , 
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0_M_6075264898.xml
+
+ÓRDENES DE COMPRA: 4500004126, 4500004126, 4500004126, 4500004126, 4500004126, 4500004126, 4500004126, 4500004126, 4500004126, 4500004126, 4500004126, 4500004126, 4500004126, 4500004126, 4500004126, 4500004126, 4500004126, 4500004126
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+CASO #267
+================================================================================
+UUID: ff4ca072-d21b-4ff7-9d40-a3f5dbc76a3b
+Documentos SAP DISTINTOS: 2 [CRITICO]
+Lista DocumentoIdSAP: , , , , , , , , , , , , , , , , , , 5105609873
+Archivo XML: /RepositorioCFDI\SCD130709RR0\EnProceso\SCD130709RR0__50.xml
+
+ÓRDENES DE COMPRA: 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589, 4500009589
+
+[!] ACCION REQUERIDA:
+   - Mantener: 1 documento (el primero)
+   - ELIMINAR: 1 documento(s) en SAP MIRO
+
+================================================================================
+RESUMEN DE LIMPIEZA REQUERIDA
+================================================================================
+
+Total UUIDs afectados: 264
+Total documentos a ELIMINAR en SAP: 264.0
+
+Distribución de casos:
+  2.0 documentos: 264 UUIDs (264.0 docs a eliminar)
+
+================================================================================
+ÓRDENES DE COMPRA AFECTADAS
+================================================================================
+
+Total de OCs únicas: 251
+
+Listado de OCs:
+  • 4500000048
+  • 4500000097
+  • 4500000189
+  • 4500000212
+  • 4500000416
+  • 4500000692
+  • 4500000767
+  • 4500000796
+  • 4500000832
+  • 4500000894
+  • 4500000951
+  • 4500001000
+  • 4500001035
+  • 4500001074
+  • 4500001094
+  • 4500001120
+  • 4500001205
+  • 4500001261
+  • 4500001321
+  • 4500001436
+  • 4500001505
+  • 4500001688
+  • 4500001746
+  • 4500002242
+  • 4500002260
+  • 4500002349
+  • 4500002508
+  • 4500002691
+  • 4500002959
+  • 4500002997
+  • 4500003013
+  • 4500003019
+  • 4500003074
+  • 4500003077
+  • 4500003089
+  • 4500003095
+  • 4500003098
+  • 4500003220
+  • 4500003247
+  • 4500003275
+  • 4500003395
+  • 4500003399
+  • 4500003649
+  • 4500003652
+  • 4500003790
+  • 4500003821
+  • 4500003830
+  • 4500003848
+  • 4500003867
+  • 4500003889
+  • 4500004009
+  • 4500004014
+  • 4500004025
+  • 4500004084
+  • 4500004126
+  • 4500004131
+  • 4500004141
+  • 4500004159
+  • 4500004166
+  • 4500004195
+  • 4500004288
+  • 4500004294
+  • 4500004361
+  • 4500004516
+  • 4500004543
+  • 4500004545
+  • 4500004549
+  • 4500004574
+  • 4500004590
+  • 4500004606
+  • 4500004608
+  • 4500004618
+  • 4500004620
+  • 4500004646
+  • 4500004697
+  • 4500004718
+  • 4500005168
+  • 4500005207
+  • 4500005291
+  • 4500005453
+  • 4500005455
+  • 4500005467
+  • 4500005491
+  • 4500005536
+  • 4500005559
+  • 4500005603
+  • 4500005605
+  • 4500005644
+  • 4500005679
+  • 4500005723
+  • 4500005731
+  • 4500005734
+  • 4500005743
+  • 4500005771
+  • 4500005775
+  • 4500005821
+  • 4500005867
+  • 4500005917
+  • 4500005930
+  • 4500005938
+  • 4500005958
+  • 4500006098
+  • 4500006101
+  • 4500006116
+  • 4500006165
+  • 4500006171
+  • 4500006173
+  • 4500006289
+  • 4500006301
+  • 4500006329
+  • 4500006356
+  • 4500006357
+  • 4500006362
+  • 4500006425
+  • 4500006470
+  • 4500006485
+  • 4500006502
+  • 4500006504
+  • 4500006709
+  • 4500006766
+  • 4500006774
+  • 4500006854
+  • 4500006856
+  • 4500006858
+  • 4500006864
+  • 4500006870
+  • 4500007057
+  • 4500007064
+  • 4500007127
+  • 4500007195
+  • 4500007228
+  • 4500007346
+  • 4500007358
+  • 4500007367
+  • 4500007393
+  • 4500007485
+  • 4500007502
+  • 4500007517
+  • 4500007569
+  • 4500007576
+  • 4500007665
+  • 4500007679
+  • 4500007734
+  • 4500007745
+  • 4500007753
+  • 4500007782
+  • 4500007785
+  • 4500007833
+  • 4500007878
+  • 4500007879
+  • 4500007992
+  • 4500008013
+  • 4500008057
+  • 4500008066
+  • 4500008079
+  • 4500008105
+  • 4500008149
+  • 4500008173
+  • 4500008174
+  • 4500008202
+  • 4500008249
+  • 4500008288
+  • 4500008402
+  • 4500008407
+  • 4500008736
+  • 4500008774
+  • 4500008905
+  • 4500008909
+  • 4500008915
+  • 4500008974
+  • 4500009007
+  • 4500009010
+  • 4500009080
+  • 4500009235
+  • 4500009341
+  • 4500009392
+  • 4500009541
+  • 4500009546
+  • 4500009577
+  • 4500009589
+  • 4500009594
+  • 4500009595
+  • 4500009630
+  • 4500009642
+  • 4500009784
+  • 4500009828
+  • 4500009838
+  • 4500009907
+  • 4500009929
+  • 4500009942
+  • 4500010008
+  • 4500010093
+  • 4500010178
+  • 4500010214
+  • 4500010631
+  • 4500010793
+  • 4500010807
+  • 4500010879
+  • 4500011061
+  • 4500011221
+  • 4500011305
+  • 4500011415
+  • 4500011434
+  • 4500011469
+  • 4500011474
+  • 4500011480
+  • 4500011484
+  • 4500011731
+  • 4500011753
+  • 4500011794
+  • 4500011959
+  • 4500012011
+  • 4500012119
+  • 4500012749
+  • 4500012756
+  • 4500012957
+  • 4500013030
+  • 4500013183
+  • 4500013340
+  • 4500013976
+  • 4500014123
+  • 4500014180
+  • 4500014215
+  • 4500014298
+  • 4500014404
+  • 4500014421
+  • 4500014443
+  • 4500014529
+  • 4500014830
+  • 4500014835
+  • 4500014838
+  • 4500014914
+  • 4500014916
+  • 4500015100
+  • 4500015182
+  • 4500015187
+  • 4500015189
+  • 4500015194
+  • 4500015266
+  • 4500015316
+  • 4500015323
+  • 4500015514
+  • 4500015519
+  • 4500015754
+  • 4500017155
+  • 4500018231
+  • 4500019016
+  • 4500020330
+  • 4500020469
+  • 4500022617
+  • 4500023096
+
+================================================================================
+EXPORTANDO RESULTADOS
+================================================================================
+
+[OK] Archivo exportado: CASOS_CRITICOS_DETALLADO.xlsx
+   - Hoja 'Casos_Criticos': 264 UUIDs
+   - Hoja 'Resumen': Metricas clave
+   - Hoja 'Ordenes_Afectadas': 251 OCs
+
+================================================================================
+ANÁLISIS COMPLETADO
+================================================================================

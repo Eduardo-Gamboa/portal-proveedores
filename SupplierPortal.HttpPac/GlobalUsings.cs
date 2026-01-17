@@ -1,0 +1,10 @@
+﻿global using Microsoft.Extensions.DependencyInjection;
+global using Microsoft.Extensions.DependencyInjection.Extensions;
+global using SupplierPortal.Abstractions.Helpers;
+global using SupplierPortal.Abstractions.Interfaces;
+global using SupplierPortal.Abstractions.Models;
+global using SupplierPortal.HttpPac.Interfaces;
+global using SupplierPortal.HttpPac.Models;
+global using SupplierPortal.HttpPac.Services;
+global using System.Net;
+global using System.Text;
